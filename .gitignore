@@ -45,3 +45,6 @@ venv/
 /08b_mapping_PRIVATE.csv
 /08b_menschliche_validierung*.xlsx
 /gemma_suite_logs/
+
+# Manuscript published separately on SSRN
+/paper/
