@@ -2,7 +2,7 @@
 
 Research companion to *From Historical Indexing to Retrieval-Augmented Generation: Evaluating the Knowledge Organization of Sandrart’s Iconologia Deorum (1680)*, by Sascha Frank.
 
-Four corpus variants (fixed, structural, historical precise, historical extended) are compared using 50 questions, BM25 retrieval and ten model configurations. The main and exploratory transfer experiments comprise 2,000 answers. This is a preparation-stage repository; full reproduction requires additional text-bearing inputs pending rights review, the original model versions and access to the judge API. Aggregate results are in `results/`.
+Four corpus variants (fixed, structural, historical precise, historical extended) are compared using 50 questions, BM25 retrieval and ten model configurations. The main and exploratory transfer experiments comprise 2,000 answers. This repository provides reconstruction and evaluation software, text-minimized benchmark data and numerical results. Full experimental reproduction requires the original source revision, model versions and access to the judge API. Aggregate results are in `results/`.
 
 ## Setup
 
@@ -44,7 +44,13 @@ Export requires fresh course directories. Export defaults preserve the original 
 
 ## Evaluation
 
-The original benchmark JSON must be available locally at `benchmark_questions.json` (contains source quotations). Run from the repository root:
+Restore the original benchmark locally after source reconstruction using:
+
+```bash
+python3 scripts/analysis/09_restore_benchmark.py
+```
+
+Run from the repository root:
 
 ```bash
 E=scripts/evaluation
@@ -67,7 +73,7 @@ The original analysis scripts resolve inputs relative to their own location. Cop
 
 ## Rights and citation
 
-See DATA_LICENSE.md and CITATION.cff. The original Tutor is a separate MIT-licensed dependency, not a fork. The manuscript and final data availability statement will be added after review.
+See DATA_LICENSE.md and CITATION.cff. The original Tutor is a separate MIT-licensed dependency, not a fork. The accompanying research note will be published separately on SSRN. Its bibliographic reference will be added here once available.
 
 ## Fine-tuned model availability
 
