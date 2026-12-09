@@ -1,0 +1,1028 @@
+{
+  "main": {
+    "variants": {
+      "a": {
+        "n": 400,
+        "correctness": 0.7075,
+        "completeness": 0.755,
+        "grounding": 1.2279792746113989,
+        "grounding_n": 386,
+        "hallucination": 0.525,
+        "refusal": 0.2375,
+        "context_words": 493.2,
+        "output_tokens": 73.385,
+        "length": 5,
+        "cost": 1.903704
+      },
+      "b": {
+        "n": 400,
+        "correctness": 0.7825,
+        "completeness": 0.8675,
+        "grounding": 1.227390180878553,
+        "grounding_n": 387,
+        "hallucination": 0.5225,
+        "refusal": 0.2275,
+        "context_words": 442.04,
+        "output_tokens": 73.855,
+        "length": 5,
+        "cost": 1.835234
+      },
+      "c1": {
+        "n": 400,
+        "correctness": 0.855,
+        "completeness": 0.9275,
+        "grounding": 1.3429319371727748,
+        "grounding_n": 382,
+        "hallucination": 0.455,
+        "refusal": 0.2325,
+        "context_words": 349.3,
+        "output_tokens": 71.015,
+        "length": 4,
+        "cost": 1.688024
+      },
+      "c2": {
+        "n": 400,
+        "correctness": 0.8375,
+        "completeness": 0.905,
+        "grounding": 1.2936507936507937,
+        "grounding_n": 378,
+        "hallucination": 0.485,
+        "refusal": 0.2325,
+        "context_words": 394.78,
+        "output_tokens": 70.4175,
+        "length": 6,
+        "cost": 1.754906
+      }
+    },
+    "categories": {
+      "1": {
+        "a": {
+          "n": 80,
+          "correctness": 0.65,
+          "completeness": 0.675,
+          "grounding": 1.2784810126582278,
+          "grounding_n": 79,
+          "hallucination": 0.5125,
+          "refusal": 0.2375,
+          "context_words": 500,
+          "output_tokens": 65.9,
+          "length": 1,
+          "cost": 0.382304
+        },
+        "b": {
+          "n": 80,
+          "correctness": 0.85,
+          "completeness": 0.975,
+          "grounding": 1.3157894736842106,
+          "grounding_n": 76,
+          "hallucination": 0.4375,
+          "refusal": 0.2125,
+          "context_words": 487.9,
+          "output_tokens": 62.6625,
+          "length": 1,
+          "cost": 0.372202
+        },
+        "c1": {
+          "n": 80,
+          "correctness": 0.7375,
+          "completeness": 0.7875,
+          "grounding": 1.3506493506493507,
+          "grounding_n": 77,
+          "hallucination": 0.425,
+          "refusal": 0.25,
+          "context_words": 429.2,
+          "output_tokens": 58.4875,
+          "length": 0,
+          "cost": 0.3589
+        },
+        "c2": {
+          "n": 80,
+          "correctness": 0.6875,
+          "completeness": 0.75,
+          "grounding": 1.2597402597402598,
+          "grounding_n": 77,
+          "hallucination": 0.4625,
+          "refusal": 0.2375,
+          "context_words": 435.7,
+          "output_tokens": 64.0625,
+          "length": 0,
+          "cost": 0.363716
+        }
+      },
+      "2": {
+        "a": {
+          "n": 80,
+          "correctness": 0.5125,
+          "completeness": 0.5625,
+          "grounding": 0.9375,
+          "grounding_n": 80,
+          "hallucination": 0.675,
+          "refusal": 0.2625,
+          "context_words": 500,
+          "output_tokens": 45.0125,
+          "length": 0,
+          "cost": 0.373536
+        },
+        "b": {
+          "n": 80,
+          "correctness": 0.725,
+          "completeness": 0.725,
+          "grounding": 1.1265822784810127,
+          "grounding_n": 79,
+          "hallucination": 0.575,
+          "refusal": 0.2875,
+          "context_words": 491.9,
+          "output_tokens": 52.8625,
+          "length": 1,
+          "cost": 0.371304
+        },
+        "c1": {
+          "n": 80,
+          "correctness": 0.95,
+          "completeness": 0.925,
+          "grounding": 1.3544303797468353,
+          "grounding_n": 79,
+          "hallucination": 0.4375,
+          "refusal": 0.2375,
+          "context_words": 432.9,
+          "output_tokens": 56.3125,
+          "length": 2,
+          "cost": 0.348544
+        },
+        "c2": {
+          "n": 80,
+          "correctness": 0.975,
+          "completeness": 0.95,
+          "grounding": 1.358974358974359,
+          "grounding_n": 78,
+          "hallucination": 0.45,
+          "refusal": 0.2375,
+          "context_words": 488.6,
+          "output_tokens": 49.85,
+          "length": 1,
+          "cost": 0.362542
+        }
+      },
+      "3": {
+        "a": {
+          "n": 80,
+          "correctness": 0.9875,
+          "completeness": 1.1375,
+          "grounding": 1.3013698630136987,
+          "grounding_n": 73,
+          "hallucination": 0.4375,
+          "refusal": 0.1375,
+          "context_words": 483,
+          "output_tokens": 54.8,
+          "length": 0,
+          "cost": 0.35943200000000003
+        },
+        "b": {
+          "n": 80,
+          "correctness": 0.975,
+          "completeness": 1.1375,
+          "grounding": 1.3291139240506329,
+          "grounding_n": 79,
+          "hallucination": 0.4125,
+          "refusal": 0.1625,
+          "context_words": 405.6,
+          "output_tokens": 60.775,
+          "length": 0,
+          "cost": 0.347038
+        },
+        "c1": {
+          "n": 80,
+          "correctness": 0.8875,
+          "completeness": 1.0875,
+          "grounding": 1.2535211267605635,
+          "grounding_n": 71,
+          "hallucination": 0.525,
+          "refusal": 0.2125,
+          "context_words": 244.2,
+          "output_tokens": 47.2625,
+          "length": 0,
+          "cost": 0.29475
+        },
+        "c2": {
+          "n": 80,
+          "correctness": 0.9125,
+          "completeness": 1.125,
+          "grounding": 1.267605633802817,
+          "grounding_n": 71,
+          "hallucination": 0.5125,
+          "refusal": 0.2125,
+          "context_words": 244.2,
+          "output_tokens": 46.45,
+          "length": 0,
+          "cost": 0.29404600000000003
+        }
+      },
+      "4": {
+        "a": {
+          "n": 80,
+          "correctness": 1,
+          "completeness": 0.975,
+          "grounding": 1.4487179487179487,
+          "grounding_n": 78,
+          "hallucination": 0.4375,
+          "refusal": 0.2125,
+          "context_words": 500,
+          "output_tokens": 109.9125,
+          "length": 2,
+          "cost": 0.403306
+        },
+        "b": {
+          "n": 80,
+          "correctness": 1.0125,
+          "completeness": 1.125,
+          "grounding": 1.294871794871795,
+          "grounding_n": 78,
+          "hallucination": 0.5625,
+          "refusal": 0.15,
+          "context_words": 478.5,
+          "output_tokens": 113.2,
+          "length": 2,
+          "cost": 0.397654
+        },
+        "c1": {
+          "n": 80,
+          "correctness": 0.875,
+          "completeness": 0.9625,
+          "grounding": 1.3,
+          "grounding_n": 80,
+          "hallucination": 0.5625,
+          "refusal": 0.15,
+          "context_words": 353.3,
+          "output_tokens": 124.3375,
+          "length": 2,
+          "cost": 0.363696
+        },
+        "c2": {
+          "n": 80,
+          "correctness": 0.925,
+          "completeness": 0.9625,
+          "grounding": 1.2875,
+          "grounding_n": 80,
+          "hallucination": 0.575,
+          "refusal": 0.1375,
+          "context_words": 348.5,
+          "output_tokens": 117.3375,
+          "length": 4,
+          "cost": 0.362972
+        }
+      },
+      "5": {
+        "a": {
+          "n": 80,
+          "correctness": 0.3875,
+          "completeness": 0.425,
+          "grounding": 1.1842105263157894,
+          "grounding_n": 76,
+          "hallucination": 0.5625,
+          "refusal": 0.3375,
+          "context_words": 483,
+          "output_tokens": 91.3,
+          "length": 2,
+          "cost": 0.385126
+        },
+        "b": {
+          "n": 80,
+          "correctness": 0.35,
+          "completeness": 0.375,
+          "grounding": 1.0666666666666667,
+          "grounding_n": 75,
+          "hallucination": 0.625,
+          "refusal": 0.325,
+          "context_words": 346.3,
+          "output_tokens": 79.775,
+          "length": 1,
+          "cost": 0.347036
+        },
+        "c1": {
+          "n": 80,
+          "correctness": 0.825,
+          "completeness": 0.875,
+          "grounding": 1.4533333333333334,
+          "grounding_n": 75,
+          "hallucination": 0.325,
+          "refusal": 0.3125,
+          "context_words": 286.9,
+          "output_tokens": 68.675,
+          "length": 0,
+          "cost": 0.322134
+        },
+        "c2": {
+          "n": 80,
+          "correctness": 0.6875,
+          "completeness": 0.7375,
+          "grounding": 1.2916666666666667,
+          "grounding_n": 72,
+          "hallucination": 0.425,
+          "refusal": 0.3375,
+          "context_words": 456.9,
+          "output_tokens": 74.3875,
+          "length": 1,
+          "cost": 0.37163
+        }
+      }
+    },
+    "paired": {
+      "b": {
+        "mean_difference": 0.075,
+        "wilcoxon_p": 0.5504962128388294
+      },
+      "c1": {
+        "mean_difference": 0.1475,
+        "wilcoxon_p": 0.13796598335665386
+      },
+      "c2": {
+        "mean_difference": 0.13,
+        "wilcoxon_p": 0.11221415072393738
+      }
+    }
+  },
+  "transfer": {
+    "variants": {
+      "a": {
+        "n": 100,
+        "correctness": 0.9,
+        "completeness": 0.97,
+        "grounding": 1.6219512195121952,
+        "grounding_n": 82,
+        "hallucination": 0.25,
+        "refusal": 0.46,
+        "context_words": 493.2,
+        "output_tokens": 65.94,
+        "length": 0,
+        "cost": 0.475282
+      },
+      "b": {
+        "n": 100,
+        "correctness": 1.01,
+        "completeness": 1.16,
+        "grounding": 1.630952380952381,
+        "grounding_n": 84,
+        "hallucination": 0.29,
+        "refusal": 0.39,
+        "context_words": 442.04,
+        "output_tokens": 72.22,
+        "length": 0,
+        "cost": 0.460458
+      },
+      "c1": {
+        "n": 100,
+        "correctness": 1,
+        "completeness": 1.11,
+        "grounding": 1.5604395604395604,
+        "grounding_n": 91,
+        "hallucination": 0.3,
+        "refusal": 0.37,
+        "context_words": 349.3,
+        "output_tokens": 64.87,
+        "length": 0,
+        "cost": 0.423672
+      },
+      "c2": {
+        "n": 100,
+        "correctness": 1.02,
+        "completeness": 1.12,
+        "grounding": 1.5730337078651686,
+        "grounding_n": 89,
+        "hallucination": 0.32,
+        "refusal": 0.38,
+        "context_words": 394.78,
+        "output_tokens": 65.79,
+        "length": 0,
+        "cost": 0.439562
+      }
+    },
+    "categories": {
+      "1": {
+        "a": {
+          "n": 20,
+          "correctness": 0.8,
+          "completeness": 0.85,
+          "grounding": 1.6875,
+          "grounding_n": 16,
+          "hallucination": 0.15,
+          "refusal": 0.5,
+          "context_words": 500,
+          "output_tokens": 59.75,
+          "length": 0,
+          "cost": 0.09409000000000001
+        },
+        "b": {
+          "n": 20,
+          "correctness": 1.05,
+          "completeness": 1.25,
+          "grounding": 1.588235294117647,
+          "grounding_n": 17,
+          "hallucination": 0.3,
+          "refusal": 0.35,
+          "context_words": 487.9,
+          "output_tokens": 58.75,
+          "length": 0,
+          "cost": 0.093074
+        },
+        "c1": {
+          "n": 20,
+          "correctness": 1,
+          "completeness": 1.15,
+          "grounding": 1.6666666666666667,
+          "grounding_n": 18,
+          "hallucination": 0.25,
+          "refusal": 0.45,
+          "context_words": 429.2,
+          "output_tokens": 52.2,
+          "length": 0,
+          "cost": 0.089318
+        },
+        "c2": {
+          "n": 20,
+          "correctness": 0.95,
+          "completeness": 1.15,
+          "grounding": 1.588235294117647,
+          "grounding_n": 17,
+          "hallucination": 0.3,
+          "refusal": 0.45,
+          "context_words": 435.7,
+          "output_tokens": 52.6,
+          "length": 0,
+          "cost": 0.090124
+        }
+      },
+      "2": {
+        "a": {
+          "n": 20,
+          "correctness": 0.65,
+          "completeness": 0.75,
+          "grounding": 1.5625,
+          "grounding_n": 16,
+          "hallucination": 0.35,
+          "refusal": 0.6,
+          "context_words": 500,
+          "output_tokens": 58.55,
+          "length": 0,
+          "cost": 0.095182
+        },
+        "b": {
+          "n": 20,
+          "correctness": 0.95,
+          "completeness": 0.95,
+          "grounding": 1.6666666666666667,
+          "grounding_n": 15,
+          "hallucination": 0.25,
+          "refusal": 0.5,
+          "context_words": 491.9,
+          "output_tokens": 62,
+          "length": 0,
+          "cost": 0.09446
+        },
+        "c1": {
+          "n": 20,
+          "correctness": 1,
+          "completeness": 1.1,
+          "grounding": 1.6842105263157894,
+          "grounding_n": 19,
+          "hallucination": 0.25,
+          "refusal": 0.4,
+          "context_words": 432.9,
+          "output_tokens": 52.85,
+          "length": 0,
+          "cost": 0.088452
+        },
+        "c2": {
+          "n": 20,
+          "correctness": 1.1,
+          "completeness": 1.2,
+          "grounding": 1.5555555555555556,
+          "grounding_n": 18,
+          "hallucination": 0.3,
+          "refusal": 0.4,
+          "context_words": 488.6,
+          "output_tokens": 55.3,
+          "length": 0,
+          "cost": 0.091806
+        }
+      },
+      "3": {
+        "a": {
+          "n": 20,
+          "correctness": 1.25,
+          "completeness": 1.5,
+          "grounding": 1.631578947368421,
+          "grounding_n": 19,
+          "hallucination": 0.35,
+          "refusal": 0.25,
+          "context_words": 483,
+          "output_tokens": 64.05,
+          "length": 0,
+          "cost": 0.090106
+        },
+        "b": {
+          "n": 20,
+          "correctness": 1.2,
+          "completeness": 1.55,
+          "grounding": 1.5789473684210527,
+          "grounding_n": 19,
+          "hallucination": 0.4,
+          "refusal": 0.25,
+          "context_words": 405.6,
+          "output_tokens": 80.1,
+          "length": 0,
+          "cost": 0.087446
+        },
+        "c1": {
+          "n": 20,
+          "correctness": 1,
+          "completeness": 1.2,
+          "grounding": 1.411764705882353,
+          "grounding_n": 17,
+          "hallucination": 0.35,
+          "refusal": 0.3,
+          "context_words": 244.2,
+          "output_tokens": 49.55,
+          "length": 0,
+          "cost": 0.07258
+        },
+        "c2": {
+          "n": 20,
+          "correctness": 1,
+          "completeness": 1.2,
+          "grounding": 1.5,
+          "grounding_n": 18,
+          "hallucination": 0.3,
+          "refusal": 0.3,
+          "context_words": 244.2,
+          "output_tokens": 49.55,
+          "length": 0,
+          "cost": 0.0732
+        }
+      },
+      "4": {
+        "a": {
+          "n": 20,
+          "correctness": 1.25,
+          "completeness": 1.15,
+          "grounding": 1.6470588235294117,
+          "grounding_n": 17,
+          "hallucination": 0.2,
+          "refusal": 0.3,
+          "context_words": 500,
+          "output_tokens": 73.85,
+          "length": 0,
+          "cost": 0.09996
+        },
+        "b": {
+          "n": 20,
+          "correctness": 1.35,
+          "completeness": 1.45,
+          "grounding": 1.7222222222222223,
+          "grounding_n": 18,
+          "hallucination": 0.25,
+          "refusal": 0.2,
+          "context_words": 478.5,
+          "output_tokens": 78.95,
+          "length": 0,
+          "cost": 0.09790599999999999
+        },
+        "c1": {
+          "n": 20,
+          "correctness": 1.05,
+          "completeness": 1.1,
+          "grounding": 1.3,
+          "grounding_n": 20,
+          "hallucination": 0.5,
+          "refusal": 0.2,
+          "context_words": 353.3,
+          "output_tokens": 107.25,
+          "length": 0,
+          "cost": 0.092304
+        },
+        "c2": {
+          "n": 20,
+          "correctness": 1.15,
+          "completeness": 1.15,
+          "grounding": 1.5,
+          "grounding_n": 20,
+          "hallucination": 0.5,
+          "refusal": 0.2,
+          "context_words": 348.5,
+          "output_tokens": 104.65,
+          "length": 0,
+          "cost": 0.092014
+        }
+      },
+      "5": {
+        "a": {
+          "n": 20,
+          "correctness": 0.55,
+          "completeness": 0.6,
+          "grounding": 1.5714285714285714,
+          "grounding_n": 14,
+          "hallucination": 0.2,
+          "refusal": 0.65,
+          "context_words": 483,
+          "output_tokens": 73.5,
+          "length": 0,
+          "cost": 0.095944
+        },
+        "b": {
+          "n": 20,
+          "correctness": 0.5,
+          "completeness": 0.6,
+          "grounding": 1.6,
+          "grounding_n": 15,
+          "hallucination": 0.25,
+          "refusal": 0.65,
+          "context_words": 346.3,
+          "output_tokens": 81.3,
+          "length": 0,
+          "cost": 0.087572
+        },
+        "c1": {
+          "n": 20,
+          "correctness": 0.95,
+          "completeness": 1,
+          "grounding": 1.7647058823529411,
+          "grounding_n": 17,
+          "hallucination": 0.15,
+          "refusal": 0.5,
+          "context_words": 286.9,
+          "output_tokens": 62.5,
+          "length": 0,
+          "cost": 0.081018
+        },
+        "c2": {
+          "n": 20,
+          "correctness": 0.9,
+          "completeness": 0.9,
+          "grounding": 1.75,
+          "grounding_n": 16,
+          "hallucination": 0.2,
+          "refusal": 0.55,
+          "context_words": 456.9,
+          "output_tokens": 66.85,
+          "length": 0,
+          "cost": 0.092418
+        }
+      }
+    },
+    "paired": {
+      "b": {
+        "mean_difference": 0.11,
+        "wilcoxon_p": 0.25763363434246733
+      },
+      "c1": {
+        "mean_difference": 0.1,
+        "wilcoxon_p": 0.36145300334070685
+      },
+      "c2": {
+        "mean_difference": 0.12,
+        "wilcoxon_p": 0.27851506396617687
+      }
+    }
+  },
+  "all": {
+    "variants": {
+      "a": {
+        "n": 500,
+        "correctness": 0.746,
+        "completeness": 0.798,
+        "grounding": 1.297008547008547,
+        "grounding_n": 468,
+        "hallucination": 0.47,
+        "refusal": 0.282,
+        "context_words": 493.2,
+        "output_tokens": 71.896,
+        "length": 5,
+        "cost": 2.378986
+      },
+      "b": {
+        "n": 500,
+        "correctness": 0.828,
+        "completeness": 0.926,
+        "grounding": 1.2993630573248407,
+        "grounding_n": 471,
+        "hallucination": 0.476,
+        "refusal": 0.26,
+        "context_words": 442.04,
+        "output_tokens": 73.528,
+        "length": 5,
+        "cost": 2.295692
+      },
+      "c1": {
+        "n": 500,
+        "correctness": 0.884,
+        "completeness": 0.964,
+        "grounding": 1.3847780126849893,
+        "grounding_n": 473,
+        "hallucination": 0.424,
+        "refusal": 0.26,
+        "context_words": 349.3,
+        "output_tokens": 69.786,
+        "length": 4,
+        "cost": 2.111696
+      },
+      "c2": {
+        "n": 500,
+        "correctness": 0.874,
+        "completeness": 0.948,
+        "grounding": 1.3468950749464668,
+        "grounding_n": 467,
+        "hallucination": 0.452,
+        "refusal": 0.262,
+        "context_words": 394.78,
+        "output_tokens": 69.492,
+        "length": 6,
+        "cost": 2.194468
+      }
+    },
+    "categories": {
+      "1": {
+        "a": {
+          "n": 100,
+          "correctness": 0.68,
+          "completeness": 0.71,
+          "grounding": 1.3473684210526315,
+          "grounding_n": 95,
+          "hallucination": 0.44,
+          "refusal": 0.29,
+          "context_words": 500,
+          "output_tokens": 64.67,
+          "length": 1,
+          "cost": 0.476394
+        },
+        "b": {
+          "n": 100,
+          "correctness": 0.89,
+          "completeness": 1.03,
+          "grounding": 1.3655913978494623,
+          "grounding_n": 93,
+          "hallucination": 0.41,
+          "refusal": 0.24,
+          "context_words": 487.9,
+          "output_tokens": 61.88,
+          "length": 1,
+          "cost": 0.465276
+        },
+        "c1": {
+          "n": 100,
+          "correctness": 0.79,
+          "completeness": 0.86,
+          "grounding": 1.4105263157894736,
+          "grounding_n": 95,
+          "hallucination": 0.39,
+          "refusal": 0.29,
+          "context_words": 429.2,
+          "output_tokens": 57.23,
+          "length": 0,
+          "cost": 0.448218
+        },
+        "c2": {
+          "n": 100,
+          "correctness": 0.74,
+          "completeness": 0.83,
+          "grounding": 1.3191489361702127,
+          "grounding_n": 94,
+          "hallucination": 0.43,
+          "refusal": 0.28,
+          "context_words": 435.7,
+          "output_tokens": 61.77,
+          "length": 0,
+          "cost": 0.45384
+        }
+      },
+      "2": {
+        "a": {
+          "n": 100,
+          "correctness": 0.54,
+          "completeness": 0.6,
+          "grounding": 1.0416666666666667,
+          "grounding_n": 96,
+          "hallucination": 0.61,
+          "refusal": 0.33,
+          "context_words": 500,
+          "output_tokens": 47.72,
+          "length": 0,
+          "cost": 0.468718
+        },
+        "b": {
+          "n": 100,
+          "correctness": 0.77,
+          "completeness": 0.77,
+          "grounding": 1.2127659574468086,
+          "grounding_n": 94,
+          "hallucination": 0.51,
+          "refusal": 0.33,
+          "context_words": 491.9,
+          "output_tokens": 54.69,
+          "length": 1,
+          "cost": 0.465764
+        },
+        "c1": {
+          "n": 100,
+          "correctness": 0.96,
+          "completeness": 0.96,
+          "grounding": 1.4183673469387754,
+          "grounding_n": 98,
+          "hallucination": 0.4,
+          "refusal": 0.27,
+          "context_words": 432.9,
+          "output_tokens": 55.62,
+          "length": 2,
+          "cost": 0.436996
+        },
+        "c2": {
+          "n": 100,
+          "correctness": 1,
+          "completeness": 1,
+          "grounding": 1.3958333333333333,
+          "grounding_n": 96,
+          "hallucination": 0.42,
+          "refusal": 0.27,
+          "context_words": 488.6,
+          "output_tokens": 50.94,
+          "length": 1,
+          "cost": 0.454348
+        }
+      },
+      "3": {
+        "a": {
+          "n": 100,
+          "correctness": 1.04,
+          "completeness": 1.21,
+          "grounding": 1.3695652173913044,
+          "grounding_n": 92,
+          "hallucination": 0.42,
+          "refusal": 0.16,
+          "context_words": 483,
+          "output_tokens": 56.65,
+          "length": 0,
+          "cost": 0.449538
+        },
+        "b": {
+          "n": 100,
+          "correctness": 1.02,
+          "completeness": 1.22,
+          "grounding": 1.3775510204081634,
+          "grounding_n": 98,
+          "hallucination": 0.41,
+          "refusal": 0.18,
+          "context_words": 405.6,
+          "output_tokens": 64.64,
+          "length": 0,
+          "cost": 0.434484
+        },
+        "c1": {
+          "n": 100,
+          "correctness": 0.91,
+          "completeness": 1.11,
+          "grounding": 1.2840909090909092,
+          "grounding_n": 88,
+          "hallucination": 0.49,
+          "refusal": 0.23,
+          "context_words": 244.2,
+          "output_tokens": 47.72,
+          "length": 0,
+          "cost": 0.36733
+        },
+        "c2": {
+          "n": 100,
+          "correctness": 0.93,
+          "completeness": 1.14,
+          "grounding": 1.3146067415730338,
+          "grounding_n": 89,
+          "hallucination": 0.47,
+          "refusal": 0.23,
+          "context_words": 244.2,
+          "output_tokens": 47.07,
+          "length": 0,
+          "cost": 0.367246
+        }
+      },
+      "4": {
+        "a": {
+          "n": 100,
+          "correctness": 1.05,
+          "completeness": 1.01,
+          "grounding": 1.4842105263157894,
+          "grounding_n": 95,
+          "hallucination": 0.39,
+          "refusal": 0.23,
+          "context_words": 500,
+          "output_tokens": 102.7,
+          "length": 2,
+          "cost": 0.503266
+        },
+        "b": {
+          "n": 100,
+          "correctness": 1.08,
+          "completeness": 1.19,
+          "grounding": 1.375,
+          "grounding_n": 96,
+          "hallucination": 0.5,
+          "refusal": 0.16,
+          "context_words": 478.5,
+          "output_tokens": 106.35,
+          "length": 2,
+          "cost": 0.49556
+        },
+        "c1": {
+          "n": 100,
+          "correctness": 0.91,
+          "completeness": 0.99,
+          "grounding": 1.3,
+          "grounding_n": 100,
+          "hallucination": 0.55,
+          "refusal": 0.16,
+          "context_words": 353.3,
+          "output_tokens": 120.92,
+          "length": 2,
+          "cost": 0.456
+        },
+        "c2": {
+          "n": 100,
+          "correctness": 0.97,
+          "completeness": 1,
+          "grounding": 1.33,
+          "grounding_n": 100,
+          "hallucination": 0.56,
+          "refusal": 0.15,
+          "context_words": 348.5,
+          "output_tokens": 114.8,
+          "length": 4,
+          "cost": 0.454986
+        }
+      },
+      "5": {
+        "a": {
+          "n": 100,
+          "correctness": 0.42,
+          "completeness": 0.46,
+          "grounding": 1.2444444444444445,
+          "grounding_n": 90,
+          "hallucination": 0.49,
+          "refusal": 0.4,
+          "context_words": 483,
+          "output_tokens": 87.74,
+          "length": 2,
+          "cost": 0.48107
+        },
+        "b": {
+          "n": 100,
+          "correctness": 0.38,
+          "completeness": 0.42,
+          "grounding": 1.1555555555555554,
+          "grounding_n": 90,
+          "hallucination": 0.55,
+          "refusal": 0.39,
+          "context_words": 346.3,
+          "output_tokens": 80.08,
+          "length": 1,
+          "cost": 0.434608
+        },
+        "c1": {
+          "n": 100,
+          "correctness": 0.85,
+          "completeness": 0.9,
+          "grounding": 1.5108695652173914,
+          "grounding_n": 92,
+          "hallucination": 0.29,
+          "refusal": 0.35,
+          "context_words": 286.9,
+          "output_tokens": 67.44,
+          "length": 0,
+          "cost": 0.403152
+        },
+        "c2": {
+          "n": 100,
+          "correctness": 0.73,
+          "completeness": 0.77,
+          "grounding": 1.375,
+          "grounding_n": 88,
+          "hallucination": 0.38,
+          "refusal": 0.38,
+          "context_words": 456.9,
+          "output_tokens": 72.88,
+          "length": 1,
+          "cost": 0.464048
+        }
+      }
+    },
+    "paired": {
+      "b": {
+        "mean_difference": 0.082,
+        "wilcoxon_p": 0.5589902649728262
+      },
+      "c1": {
+        "mean_difference": 0.138,
+        "wilcoxon_p": 0.16053030540401003
+      },
+      "c2": {
+        "mean_difference": 0.128,
+        "wilcoxon_p": 0.13889936860092816
+      }
+    }
+  }
+}

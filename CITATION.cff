@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Sandrart Historical RAG"
+type: software
+authors:
+  - family-names: Frank
+    given-names: Sascha
+    orcid: "https://orcid.org/0000-0002-0588-0081"
+repository-code: "https://github.com/frankmst/Sandrart-Historical-RAG"
+license: MIT

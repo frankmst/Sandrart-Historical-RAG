@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Historical source and generated corpora
+/data/
+/output/
+*.xml
+
+# Local evaluation runs
+/evaluation_answers*/
+/evaluation_judge*/
+/evaluation_retrieval/
+
+# Temporary files and archives
+*.log
+*.tar.gz
+*.zip
+*.bak
+*~
+
+# LaTeX build files
+*.aux
+*.out
+*.toc
+*.bbl
+*.blg
+*.synctex.gz
+
+# Editors
+.vscode/
+.idea/
+
+# Text-bearing and private local inputs pending review
+/benchmark_questions.json
+/08b_mapping_PRIVATE.csv
+/08b_menschliche_validierung*.xlsx
+/gemma_suite_logs/

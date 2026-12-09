@@ -1,0 +1,1292 @@
+[
+  {
+    "case_id": "rec-001",
+    "entry_id": "idx-0001",
+    "original_target": "#a1529.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-01126",
+        "original_rank": 2
+      }
+    ],
+    "reason": "Erklärt den Aal als Zeichen der Missgunst durch sein abgesondertes Leben."
+  },
+  {
+    "case_id": "rec-002",
+    "entry_id": "idx-0002",
+    "original_target": null,
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-01126",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Beschreibt das abgesonderte Leben des Aals."
+  },
+  {
+    "case_id": "rec-003",
+    "entry_id": "idx-0005",
+    "original_target": "#a1445.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00682",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Nennt Archelous im Zusammenhang mit der Natur der süssen Wasser."
+  },
+  {
+    "case_id": "rec-004",
+    "entry_id": "idx-0015",
+    "original_target": "#a1557.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-01253",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Beschreibt die Trauerbräuche der Adonia ausdrücklich."
+  },
+  {
+    "case_id": "rec-005",
+    "entry_id": "idx-0018",
+    "original_target": "#a1492.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00919",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Nennt Aega ausdrücklich eine Tochter der Sonne."
+  },
+  {
+    "case_id": "rec-006",
+    "entry_id": "idx-0021",
+    "original_target": "#a1347.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00301",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Sagt ausdrücklich, die Griechen hätten den Gottesdienst von den Egyptiern entlehnt."
+  },
+  {
+    "case_id": "rec-007",
+    "entry_id": "idx-0022",
+    "original_target": "#a1349.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00305",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Belegt die Verehrung der Elemente ohne aufgerichtete Bilder."
+  },
+  {
+    "case_id": "rec-008",
+    "entry_id": "idx-0023",
+    "original_target": "#a1355.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00327",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Nennt ausdrücklich die abscheulichen Bildnisse der Egyptier."
+  },
+  {
+    "case_id": "rec-009",
+    "entry_id": "idx-0024",
+    "original_target": "#a1388.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00453",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Nennt Luna, Bacchus und Neumondfeste als Ausnahmen für das Schweineopfer."
+  },
+  {
+    "case_id": "rec-010",
+    "entry_id": "idx-0025",
+    "original_target": "#a1391.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00466",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Erklärt das Verbot des Kuhopfers mit der Verwandlung der Isis in eine Kuh."
+  },
+  {
+    "case_id": "rec-011",
+    "entry_id": "idx-0026",
+    "original_target": "#a1414.1",
+    "status": "partial",
+    "selected_units": [
+      {
+        "unit_id": "src-00562",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Erklärt den Türschmuck als Zeichen von Adel und Alter des Hauses, nennt aber Geierfedern statt Pfauenfedern."
+  },
+  {
+    "case_id": "rec-012",
+    "entry_id": "idx-0027",
+    "original_target": "#a1444.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00679",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Beschreibt die wechselnden königlichen Kopfbedeckungen der Ägypter."
+  },
+  {
+    "case_id": "rec-013",
+    "entry_id": "idx-0031",
+    "original_target": "#a1454.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00723",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Deutet den Hölleneintritt des Aeneas als Abkehr vom Laster und Kampf gegen böse Begierden."
+  },
+  {
+    "case_id": "rec-014",
+    "entry_id": "idx-0034",
+    "original_target": "#a1354.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00321",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Nennt ausdrücklich die Statue aus einem Keuschbaum in Laconien."
+  },
+  {
+    "case_id": "rec-015",
+    "entry_id": "idx-0035",
+    "original_target": "#a1354.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00321",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Erklärt den Beinamen Agnites durch das Holz des Keuschbaums."
+  },
+  {
+    "case_id": "rec-016",
+    "entry_id": "idx-0040",
+    "original_target": "#a1377.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00392",
+        "original_rank": 2
+      }
+    ],
+    "reason": "Beschreibt ausdrücklich das Bildnis in Epidaurus nach Pausanias."
+  },
+  {
+    "case_id": "rec-017",
+    "entry_id": "idx-0041",
+    "original_target": "#a1377.2",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00393",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Beschreibt das marmorne Bildnis in Auxim und seine Attribute."
+  },
+  {
+    "case_id": "rec-018",
+    "entry_id": "idx-0047",
+    "original_target": "#a1427.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00618",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Nennt Aesculapius ausdrücklich als von Hunden ernährt."
+  },
+  {
+    "case_id": "rec-019",
+    "entry_id": "idx-0056",
+    "original_target": "#a1352.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00316",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Berichtet ausdrücklich von Agesilaus Ablehnung der Statuenehre."
+  },
+  {
+    "case_id": "rec-020",
+    "entry_id": "idx-0057",
+    "original_target": "#a1472.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00824",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Verbindet das Umwerfen der Hermen mit dem Verdacht auf Streben nach dem Principat."
+  },
+  {
+    "case_id": "rec-021",
+    "entry_id": "idx-0058",
+    "original_target": "#a1504.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00983",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Verwandlung des Alectryon in einen Hahn ausdrücklich erzählt."
+  },
+  {
+    "case_id": "rec-022",
+    "entry_id": "idx-0059",
+    "original_target": "#a1513.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-01028",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Olympia wird ausdrücklich als Alexanders Mutter genannt, die von einer Schlange geschwängert worden sein soll."
+  },
+  {
+    "case_id": "rec-023",
+    "entry_id": "idx-0060",
+    "original_target": "#a1426.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00606",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Das Gedicht nennt den Almon und seine Mündung in den Tiber."
+  },
+  {
+    "case_id": "rec-024",
+    "entry_id": "idx-0074",
+    "original_target": "#a1542.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-01187",
+        "original_rank": 1
+      },
+      {
+        "unit_id": "src-01189",
+        "original_rank": 2
+      }
+    ],
+    "reason": "Absatz und Petrarca-Verse belegen ausdrücklich, dass Amor nicht blind sei."
+  },
+  {
+    "case_id": "rec-025",
+    "entry_id": "idx-0075",
+    "original_target": "#hi1542.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-01190",
+        "original_rank": 1
+      },
+      {
+        "unit_id": "src-01192",
+        "original_rank": 4
+      }
+    ],
+    "reason": "Einleitung nennt Amor fugitivus; das folgende deutsche Gedicht beschreibt ihn ausführlich."
+  },
+  {
+    "case_id": "rec-026",
+    "entry_id": "idx-0077",
+    "original_target": "#a1543.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-01192",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Gedicht beschreibt Lügen und Betrug ausdrücklich."
+  },
+  {
+    "case_id": "rec-027",
+    "entry_id": "idx-0079",
+    "original_target": "#a1545.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-01214",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Beide Schlüssel der Himmelstüren werden Amor anvertraut."
+  },
+  {
+    "case_id": "rec-028",
+    "entry_id": "idx-0082",
+    "original_target": "#a1440.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00659",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Amphitrite ausdrücklich als Gemahlin des Neptunus bezeichnet."
+  },
+  {
+    "case_id": "rec-029",
+    "entry_id": "idx-0083",
+    "original_target": "#pb-1571",
+    "status": "unresolved",
+    "selected_units": [],
+    "reason": "Keine rekonstruierte Seite und keine Kandidaten; gesonderte Suche erforderlich."
+  },
+  {
+    "case_id": "rec-030",
+    "entry_id": "idx-0086",
+    "original_target": "#a1537.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-01161",
+        "original_rank": 1
+      },
+      {
+        "unit_id": "src-01162",
+        "original_rank": 2
+      },
+      {
+        "unit_id": "src-01163",
+        "original_rank": 3
+      }
+    ],
+    "reason": "Zusammenhängende Absätze erläutern Anteros, korrigieren die erste Deutung und beschreiben seine Darstellung."
+  },
+  {
+    "case_id": "rec-031",
+    "entry_id": "idx-0089",
+    "original_target": "#a1432.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00638",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Anthracia wird ausdrücklich als arkadische Nymphe bezeichnet."
+  },
+  {
+    "case_id": "rec-032",
+    "entry_id": "idx-0091",
+    "original_target": "#a1431.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00637",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Antoninus lässt sich zum Beweis seiner Frömmigkeit öffentlich zum Ceres-Gottesdienst weihen."
+  },
+  {
+    "case_id": "rec-033",
+    "entry_id": "idx-0094",
+    "original_target": "#a1476.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00852",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Zwei Erklärungen des Hundekopfes werden ausdrücklich gegeben."
+  },
+  {
+    "case_id": "rec-034",
+    "entry_id": "idx-0098",
+    "original_target": null,
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00378",
+        "original_rank": 1
+      },
+      {
+        "unit_id": "src-00379",
+        "original_rank": 2
+      }
+    ],
+    "reason": "Name und Verehrung des Apis sowie Merkmale des lebenden Tieres werden erläutert."
+  },
+  {
+    "case_id": "rec-035",
+    "entry_id": "idx-0099",
+    "original_target": null,
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00379",
+        "original_rank": null
+      }
+    ],
+    "reason": "Registertext setzt sich in rec-036 fort; Absatz erklärt ausdrücklich die Orakelbefragung. Manuell über Folgeeintrag gefunden."
+  },
+  {
+    "case_id": "rec-036",
+    "entry_id": "idx-0100",
+    "original_target": "#a1373.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00379",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Heu oder Früchte werden angeboten; Annahme oder Ablehnung gilt als gutes oder böses Zeichen."
+  },
+  {
+    "case_id": "rec-037",
+    "entry_id": "idx-0104",
+    "original_target": "#a1367.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00356",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Apollo, Phoebus und Sol werden ausdrücklich als Namen genannt."
+  },
+  {
+    "case_id": "rec-038",
+    "entry_id": "idx-0110",
+    "original_target": "#a1369.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00363",
+        "original_rank": 2
+      }
+    ],
+    "reason": "Harfe, Schild, Pfeile sowie Bogen und Grazien werden als Attribute beschrieben."
+  },
+  {
+    "case_id": "rec-039",
+    "entry_id": "idx-0111",
+    "original_target": "#a1369.2",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00363",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Apollo wird ausdrücklich als Höllen-Gott bezeichnet; Erklärung durch übermäßige Hitze."
+  },
+  {
+    "case_id": "rec-040",
+    "entry_id": "idx-0146",
+    "original_target": "#a1509.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-01005",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Bacchae werden ausdrücklich als weibliche Begleiter des Bacchus genannt."
+  },
+  {
+    "case_id": "rec-041",
+    "entry_id": "idx-0218",
+    "original_target": "#a1397.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00498",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Brennus und der panische Schrecken seines Heeres werden ausdrücklich genannt."
+  },
+  {
+    "case_id": "rec-042",
+    "entry_id": "idx-0264",
+    "original_target": "#a1440.2",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00656",
+        "original_rank": 1
+      },
+      {
+        "unit_id": "src-00657",
+        "original_rank": 2
+      }
+    ],
+    "reason": "Lateinisches Zitat und deutsche Übertragung beschreiben Charybdis; die Randnotiz steht bei der Übertragung."
+  },
+  {
+    "case_id": "rec-043",
+    "entry_id": "idx-0296",
+    "original_target": "#a1357.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00330",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Boccatius ordnet die Ewigkeit ausdrücklich Demogorgon zu."
+  },
+  {
+    "case_id": "rec-044",
+    "entry_id": "idx-0297",
+    "original_target": "#a1357.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00330",
+        "original_rank": 2
+      }
+    ],
+    "reason": "Beschreibt Demogorgons blasse Gestalt, Nebel und Schimmel."
+  },
+  {
+    "case_id": "rec-045",
+    "entry_id": "idx-0307",
+    "original_target": "n1386.2",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00435",
+        "original_rank": 1
+      },
+      {
+        "unit_id": "src-00438",
+        "original_rank": 2
+      }
+    ],
+    "reason": "Beschreibt Dianas Wagen mit Hirschen und weitere Zugtiere samt Deutung."
+  },
+  {
+    "case_id": "rec-046",
+    "entry_id": "idx-0363",
+    "original_target": "#a1357.2",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00331",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Erklärt den Begriff Ewigkeit und grenzt ihn von immerwährender Zeit ab."
+  },
+  {
+    "case_id": "rec-047",
+    "entry_id": "idx-0364",
+    "original_target": "#a1357.3",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00331",
+        "original_rank": 1
+      },
+      {
+        "unit_id": "src-00332",
+        "original_rank": 4
+      }
+    ],
+    "reason": "Leitet die bildliche Darstellung der Ewigkeit durch Claudianus ein und enthält dessen lateinische Beschreibung."
+  },
+  {
+    "case_id": "rec-048",
+    "entry_id": "idx-0448",
+    "original_target": "#a1414.2",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00562",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Nennt ausdrücklich die Ernährung der Gänse auf gemeinen Kosten im Capitolio."
+  },
+  {
+    "case_id": "rec-049",
+    "entry_id": "idx-0495",
+    "original_target": "#a1523.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-01088",
+        "original_rank": 1
+      },
+      {
+        "unit_id": "src-01089",
+        "original_rank": 2
+      },
+      {
+        "unit_id": "src-01090",
+        "original_rank": 5
+      }
+    ],
+    "reason": "Einleitung, lateinisches Epigramm und deutsche Übertragung der Fortuna-Beschreibung; Zuschreibung im Text vorsichtig formuliert."
+  },
+  {
+    "case_id": "rec-050",
+    "entry_id": "idx-0497",
+    "original_target": "#a1523.2",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-01091",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Gibt die Beschreibung der Fortuna durch Martianus ausdrücklich wieder."
+  },
+  {
+    "case_id": "rec-051",
+    "entry_id": "idx-0542",
+    "original_target": "#a1564.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-01299",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Mercurius führt die drei Huldgöttinnen ausdrücklich an."
+  },
+  {
+    "case_id": "rec-052",
+    "entry_id": "idx-0563",
+    "original_target": "#a1371.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00369",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Die Ägypter verstanden unter dem Habichtszeichen Osiris."
+  },
+  {
+    "case_id": "rec-053",
+    "entry_id": "idx-0564",
+    "original_target": "#a1390.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00465",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Beschreibt Luna mit Habichtskopf und deutet das Attribut."
+  },
+  {
+    "case_id": "rec-054",
+    "entry_id": "idx-0568",
+    "original_target": "#a1470.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00814",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Erklärt ausdrücklich den Handkuss bei großen Herren und Fürsten."
+  },
+  {
+    "case_id": "rec-055",
+    "entry_id": "idx-0572",
+    "original_target": "#a1571.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-01308",
+        "original_rank": null
+      }
+    ],
+    "reason": "Manuelle Volltextsuche: Wahrsager schreiben dem Hahn ausdrücklich Kraft wider Hexerei und Unglück zu."
+  },
+  {
+    "case_id": "rec-056",
+    "entry_id": "idx-0641",
+    "original_target": "#a1565.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-01300",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Nennt Freundlichkeit und Schönheit ausdrücklich als Zuständigkeiten der Horen."
+  },
+  {
+    "case_id": "rec-057",
+    "entry_id": "idx-0662",
+    "original_target": "#a1421.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00587",
+        "original_rank": 1
+      },
+      {
+        "unit_id": "src-00588",
+        "original_rank": 5
+      },
+      {
+        "unit_id": "src-00589",
+        "original_rank": 3
+      },
+      {
+        "unit_id": "src-00590",
+        "original_rank": 2
+      },
+      {
+        "unit_id": "src-00591",
+        "original_rank": 7
+      },
+      {
+        "unit_id": "src-00592",
+        "original_rank": 4
+      },
+      {
+        "unit_id": "src-00593",
+        "original_rank": null
+      },
+      {
+        "unit_id": "src-00594",
+        "original_rank": null
+      },
+      {
+        "unit_id": "src-00595",
+        "original_rank": null
+      }
+    ],
+    "reason": "Catullus, Seneca und Claudianus werden mit Einleitungen, lateinischen Versen und deutschen Übertragungen belegt; Claudianus manuell im anschließenden Text ergänzt."
+  },
+  {
+    "case_id": "rec-058",
+    "entry_id": "idx-0665",
+    "original_target": "#a1363.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00346",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Nennt Janus als ersten bei den Opfern der Latiner."
+  },
+  {
+    "case_id": "rec-059",
+    "entry_id": "idx-0666",
+    "original_target": "#a1363.2",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00346",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Nennt Janus ausdrücklich als Hüter vor der Himmelstür."
+  },
+  {
+    "case_id": "rec-060",
+    "entry_id": "idx-0668",
+    "original_target": "#a1364.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00346",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Setzt Janus und Portunus ausdrücklich gleich."
+  },
+  {
+    "case_id": "rec-061",
+    "entry_id": "idx-0669",
+    "original_target": "#a1364.2",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00346",
+        "original_rank": 1
+      },
+      {
+        "unit_id": "src-00347",
+        "original_rank": 2
+      }
+    ],
+    "reason": "Macrobius deutet Janus als Sonne; der Folgeabsatz erläutert die Gleichsetzung anhand von Tag und Jahr."
+  },
+  {
+    "case_id": "rec-062",
+    "entry_id": "idx-0670",
+    "original_target": "#a1364.3",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00347",
+        "original_rank": 1
+      },
+      {
+        "unit_id": "src-00346",
+        "original_rank": 2
+      },
+      {
+        "unit_id": "src-00348",
+        "original_rank": 3
+      }
+    ],
+    "reason": "Die Absätze erklären die Gesichter als Zeitzeichen, Sonnenbild und weitere Deutungen nach Plutarchus."
+  },
+  {
+    "case_id": "rec-063",
+    "entry_id": "idx-0671",
+    "original_target": "#a1364.4",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00347",
+        "original_rank": 2
+      }
+    ],
+    "reason": "Plinius beschreibt die Fingerstellung der von Numa zur Verehrung vorgestellten Figur als Zahl 365."
+  },
+  {
+    "case_id": "rec-064",
+    "entry_id": "idx-0673",
+    "original_target": "#a1364.5",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00348",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Die Phoenicier halten Janus ausdrücklich für eine Abbildung der Welt."
+  },
+  {
+    "case_id": "rec-065",
+    "entry_id": "idx-0675",
+    "original_target": "#a1365.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00349",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Janus wird ausdrücklich mit dem Chaos vor der Welterschaffung gleichgesetzt."
+  },
+  {
+    "case_id": "rec-066",
+    "entry_id": "idx-0676",
+    "original_target": "#a1365.2",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00349",
+        "original_rank": 3
+      }
+    ],
+    "reason": "Der Absatz nennt Janus ausdrücklich einen Gott der Anfänge."
+  },
+  {
+    "case_id": "rec-067",
+    "entry_id": "idx-0678",
+    "original_target": "#a1365.3",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00350",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Vier Häupter und ihre Deutung als vier Jahreszeiten werden ausdrücklich beschrieben."
+  },
+  {
+    "case_id": "rec-068",
+    "entry_id": "idx-0679",
+    "original_target": "#a1366.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00350",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Zwölf Altäre werden ausdrücklich genannt und als Monate oder Himmelszeichen gedeutet."
+  },
+  {
+    "case_id": "rec-069",
+    "entry_id": "idx-0680",
+    "original_target": "#a1366.2",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00350",
+        "original_rank": 1
+      },
+      {
+        "unit_id": "src-00351",
+        "original_rank": 3
+      },
+      {
+        "unit_id": "src-00354",
+        "original_rank": 2
+      }
+    ],
+    "reason": "Der erste Absatz beschreibt den römischen Tempel und die Monatssymbolik; die weiteren Absätze erläutern Numas Tempel und die Kriegstore."
+  },
+  {
+    "case_id": "rec-070",
+    "entry_id": "idx-0681",
+    "original_target": "#a1366.3",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00351",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Die Namen werden ausdrücklich vom Auf- und Zuschließen der Tore hergeleitet."
+  },
+  {
+    "case_id": "rec-071",
+    "entry_id": "idx-0683",
+    "original_target": "#a1367.2",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00354",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Der Absatz erklärt die Aufstellung bei den Wechslern durch Janus als Gott der Anfänge und die Geldverleihpraxis am Monatsbeginn."
+  },
+  {
+    "case_id": "rec-072",
+    "entry_id": "idx-0684",
+    "original_target": "#a1367.3",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00354",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Der Name Junonius wird ausdrücklich mit dem Monatsanfang und Juno erklärt."
+  },
+  {
+    "case_id": "rec-073",
+    "entry_id": "idx-0685",
+    "original_target": "#a1367.4",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00354",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Vier Angesichter und die Möglichkeit des Durchgangs werden ausdrücklich als Namensgrund genannt."
+  },
+  {
+    "case_id": "rec-074",
+    "entry_id": "idx-0708",
+    "original_target": "#a1414.3",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00562",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Die Gänse werden ausdrücklich als der Juno geheiligt bezeichnet."
+  },
+  {
+    "case_id": "rec-075",
+    "entry_id": "idx-0743",
+    "original_target": "#a1408.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00540",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Die Statue mit Beil und die Herleitung des Namens Labradeus werden beschrieben."
+  },
+  {
+    "case_id": "rec-076",
+    "entry_id": "idx-0809",
+    "original_target": "#a1536.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-01158",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Der Absatz nennt ausdrücklich die Vermischung der Liebe mit Wollust und Schmerzen."
+  },
+  {
+    "case_id": "rec-077",
+    "entry_id": "idx-0854",
+    "original_target": "#a1456.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00728",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Die Krönung Plutos mit Mauerrauten wird ausdrücklich erwähnt."
+  },
+  {
+    "case_id": "rec-078",
+    "entry_id": "idx-0944",
+    "original_target": "#a1368.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00359",
+        "original_rank": 2
+      }
+    ],
+    "reason": "Der Absatz nennt zunächst drei und anschließend neun Musen."
+  },
+  {
+    "case_id": "rec-079",
+    "entry_id": "idx-0945",
+    "original_target": "#a1368.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00359",
+        "original_rank": 2
+      },
+      {
+        "unit_id": "src-00360",
+        "original_rank": 5
+      },
+      {
+        "unit_id": "src-00361",
+        "original_rank": null
+      }
+    ],
+    "reason": "Der Absatz führt die Musen ein; das lateinische Gedicht und seine deutsche Übertragung nennen die neun Musen und ihre Ämter. Die deutsche Übertragung wurde manuell ergänzt."
+  },
+  {
+    "case_id": "rec-080",
+    "entry_id": "idx-1034",
+    "original_target": "#a1401.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00517",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Der Absatz beschreibt die ägyptischen und griechischen Panbilder und die zusammengesetzte Gestalt aus Mensch und Ziege."
+  },
+  {
+    "case_id": "rec-081",
+    "entry_id": "idx-1076",
+    "original_target": null,
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00407",
+        "original_rank": 2
+      },
+      {
+        "unit_id": "src-00408",
+        "original_rank": 3
+      },
+      {
+        "unit_id": "src-00409",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Einleitung, Ovid-Zitat und deutsche Übertragung mit Randnotiz nennen Phlegon als Sonnenpferd."
+  },
+  {
+    "case_id": "rec-082",
+    "entry_id": "idx-1144",
+    "original_target": "#a1552.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-01231",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Der Absatz erklärt ausdrücklich die Weihe der Rosen an Venus."
+  },
+  {
+    "case_id": "rec-083",
+    "entry_id": "idx-1153",
+    "original_target": "#n1293.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00340",
+        "original_rank": 3
+      },
+      {
+        "unit_id": "src-00341",
+        "original_rank": 4
+      }
+    ],
+    "reason": "Die Deutung leitet ausdrücklich die Fabel ein, die im Folgeabsatz erzählt wird."
+  },
+  {
+    "case_id": "rec-084",
+    "entry_id": "idx-1154",
+    "original_target": "#a1293.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00341",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Rhea gibt Saturnus einen eingewickelten Stein, den er verschluckt."
+  },
+  {
+    "case_id": "rec-085",
+    "entry_id": "idx-1161",
+    "original_target": "#a1565.2",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-01305",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Satyrn und Silenen werden zur Unterhaltung der Zuschauer eingeführt."
+  },
+  {
+    "case_id": "rec-086",
+    "entry_id": "idx-1167",
+    "original_target": "#a1421.2",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00587",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Der Absatz beschreibt das Bildnis der Schamhaftigkeit und die verhüllte Penelope; die Verhüllung des Bildnisses wird als Vermutung formuliert."
+  },
+  {
+    "case_id": "rec-087",
+    "entry_id": "idx-1204",
+    "original_target": "#a1565.3",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-01301",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Der Text vergleicht die Schwäne ausdrücklich mit dem Schlaf."
+  },
+  {
+    "case_id": "rec-088",
+    "entry_id": "idx-1214",
+    "original_target": "#a1464.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00777",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Unbegrabene müssen laut Absatz hundert Jahre umherirren."
+  },
+  {
+    "case_id": "rec-089",
+    "entry_id": "idx-1226",
+    "original_target": "#a1565.2",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-01305",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Der Absatz erklärt die Einführung der Silenen zur Unterhaltung der Zuschauer."
+  },
+  {
+    "case_id": "rec-090",
+    "entry_id": "idx-1303",
+    "original_target": "#a1363.2",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00346",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Janus bewacht die Himmelstüren und wird mit dem Türhüter Portunus gleichgesetzt."
+  },
+  {
+    "case_id": "rec-091",
+    "entry_id": "idx-1389",
+    "original_target": "#a1495.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00932",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Vulcanus bildet laut Text in seinem Namen das Feuer vor."
+  }
+]

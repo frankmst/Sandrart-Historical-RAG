@@ -1,0 +1,576 @@
+[
+  {
+    "case_id": "ind-001",
+    "entry_id": "idx-0001",
+    "original_target": "#pb-1530",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-01126",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Der Aal wird ausdrücklich wegen seines abgesonderten Lebens als Zeichen der Missgunst erklärt."
+  },
+  {
+    "case_id": "ind-002",
+    "entry_id": "idx-0077",
+    "original_target": "#pb-1542",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-01192",
+        "original_rank": 4
+      }
+    ],
+    "reason": "Die deutsche Übertragung des Moschus-Gedichts nennt ausdrücklich Lüge und Betrug Amors."
+  },
+  {
+    "case_id": "ind-003",
+    "entry_id": "idx-0101",
+    "original_target": "#pb-1374",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00380",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Der Absatz unterscheidet den lebendig verehrten Ochsen Apis von Serapis."
+  },
+  {
+    "case_id": "ind-005",
+    "entry_id": "idx-0134",
+    "original_target": "#pb-1362",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00343",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Astarte wird ausdrücklich als Tochter des Himmels, Schwester und Gemahlin des Saturnus bezeichnet."
+  },
+  {
+    "case_id": "ind-007",
+    "entry_id": "idx-0178",
+    "original_target": "#pb-1589",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-01420",
+        "original_rank": 1
+      },
+      {
+        "unit_id": "src-01421",
+        "original_rank": 2
+      }
+    ],
+    "reason": "Die beiden Absätze erklären getrennt Kindererziehung und Zorn als Bedeutungen des Bären."
+  },
+  {
+    "case_id": "ind-008",
+    "entry_id": "idx-0182",
+    "original_target": "#pb-1462",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00762",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Bellerophons Bezwingung der Chimäre wird als Bewohnbarmachung eines Berges gedeutet."
+  },
+  {
+    "case_id": "ind-009",
+    "entry_id": "idx-0215",
+    "original_target": "#pb-1417",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00574",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Wasser und Feuer werden der Braut vorgesetzt; beide Deutungen werden erläutert."
+  },
+  {
+    "case_id": "ind-010",
+    "entry_id": "idx-0217",
+    "original_target": "#pb-1420",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00584",
+        "original_rank": 2
+      }
+    ],
+    "reason": "Der Absatz nennt Schafswolle ausdrücklich als Material des Brautgürtels und erklärt die Symbolik."
+  },
+  {
+    "case_id": "ind-011",
+    "entry_id": "idx-0222",
+    "original_target": "#pb-1493",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00925",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Der Brustharnisch der Minerva und das darin eingefügte Medusenhaupt werden ausdrücklich beschrieben."
+  },
+  {
+    "case_id": "ind-012",
+    "entry_id": "idx-0271",
+    "original_target": "#pb-1494",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00930",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Der Absatz schildert ausdrücklich die Grausamkeit des Commodus."
+  },
+  {
+    "case_id": "ind-015",
+    "entry_id": "idx-0310",
+    "original_target": "#pb-1507",
+    "status": "partial",
+    "selected_units": [
+      {
+        "unit_id": "src-00996",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Register kehrt die Rollen um: Im Text ist Silenus der Zuchtmeister des Dionysius, nicht umgekehrt."
+  },
+  {
+    "case_id": "ind-017",
+    "entry_id": "idx-0337",
+    "original_target": "#pb-1470",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00815",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Der Storch wird ausdrücklich der Einträchtigkeit gewidmet; die alternative Krähen-Deutung wird ebenfalls genannt."
+  },
+  {
+    "case_id": "ind-018",
+    "entry_id": "idx-0340",
+    "original_target": "#pb-1467",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00795",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Eisenkraut wird ausdrücklich als Friedenszeichen und im Zusammenhang mit Verbena erläutert."
+  },
+  {
+    "case_id": "ind-019",
+    "entry_id": "idx-0361",
+    "original_target": "#d1357.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00330",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Die Ewigkeit folgt nach dem Text den vornehmsten, als unsterblich geltenden Göttern überall und allezeit."
+  },
+  {
+    "case_id": "ind-020",
+    "entry_id": "idx-0364",
+    "original_target": "#pb-1358",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00333",
+        "original_rank": 1
+      },
+      {
+        "unit_id": "src-00334",
+        "original_rank": 2
+      },
+      {
+        "unit_id": "src-00332",
+        "original_rank": 3
+      }
+    ],
+    "reason": "Deutsche und lateinische poetische Darstellung der Ewigkeit sowie die anschließende Auslegung gehören zusammen."
+  },
+  {
+    "case_id": "ind-021",
+    "entry_id": "idx-0387",
+    "original_target": "#pb-1417",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00574",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Wasser und Feuer werden der Braut vorgesetzt; der Absatz erläutert den Brauch."
+  },
+  {
+    "case_id": "ind-022",
+    "entry_id": "idx-0404",
+    "original_target": "#pb-1364",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00347",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Forculus wird ausdrücklich als Gott der in Angeln beweglichen Türen genannt."
+  },
+  {
+    "case_id": "ind-024",
+    "entry_id": "idx-0421",
+    "original_target": "#pb-1364",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00347",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Forulus wird ausdrücklich als alternative Namensform des Forculus genannt."
+  },
+  {
+    "case_id": "ind-026",
+    "entry_id": "idx-0462",
+    "original_target": "#pb-1401",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00517",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Herodots Verschweigen wird als Schutz der Geheimnisse der Götter ausgelegt."
+  },
+  {
+    "case_id": "ind-029",
+    "entry_id": "idx-0543",
+    "original_target": "#pb-1494",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00930",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Der Absatz schildert ausdrücklich die Grausamkeit des Commodus."
+  },
+  {
+    "case_id": "ind-031",
+    "entry_id": "idx-0551",
+    "original_target": "#pb-1427",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00609",
+        "original_rank": 2
+      }
+    ],
+    "reason": "Die Faustina-Münze zeigt die grosse Mutter mit Turmkrone, Schild und Löwen."
+  },
+  {
+    "case_id": "ind-032",
+    "entry_id": "idx-0554",
+    "original_target": "#pb-1420",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00584",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Die Randbemerkung nennt ausdrücklich den Braut-Gürtel von Schafs Wolle."
+  },
+  {
+    "case_id": "ind-033",
+    "entry_id": "idx-0581",
+    "original_target": "#pb-1429",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00622",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Der Absatz erklärt die Lares als Hausgötter und ihre Verehrung am Herd."
+  },
+  {
+    "case_id": "ind-034",
+    "entry_id": "idx-0581",
+    "original_target": "#pb-1517",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-01050",
+        "original_rank": 1
+      },
+      {
+        "unit_id": "src-01051",
+        "original_rank": 2
+      }
+    ],
+    "reason": "Überschrift und folgender Absatz benennen und erklären die Lares als Hausgötter."
+  },
+  {
+    "case_id": "ind-035",
+    "entry_id": "idx-0583",
+    "original_target": "#pb-1518",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-01057",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Die Penates werden ausdrücklich mit den Lares verglichen und in der Randbemerkung als Art Hausgötter bezeichnet."
+  },
+  {
+    "case_id": "ind-036",
+    "entry_id": "idx-0623",
+    "original_target": "#pb-1587",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-01382",
+        "original_rank": null
+      },
+      {
+        "unit_id": "src-01383",
+        "original_rank": 4
+      },
+      {
+        "unit_id": "src-01384",
+        "original_rank": 3
+      },
+      {
+        "unit_id": "src-01385",
+        "original_rank": 2
+      },
+      {
+        "unit_id": "src-01386",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Fünf aufeinanderfolgende Absätze belegen alle sechs Bedeutungen; Unvorsichtigkeit liegt außerhalb der Kandidatenliste."
+  },
+  {
+    "case_id": "ind-037",
+    "entry_id": "idx-0629",
+    "original_target": "#pb-1432",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00638",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Der Absatz bezeichnet die weinlosen Opfer als Hochzeit der Ceres."
+  },
+  {
+    "case_id": "ind-039",
+    "entry_id": "idx-0650",
+    "original_target": "#pb-1517",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-01054",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Der Hund neben den Lares wird ausdrücklich beschrieben und gedeutet."
+  },
+  {
+    "case_id": "ind-040",
+    "entry_id": "idx-0657",
+    "original_target": "#pb-1593",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-01542",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Der Hut wird ausdrücklich als Zeichen der Freiheit erklärt."
+  },
+  {
+    "case_id": "ind-041",
+    "entry_id": "idx-0678",
+    "original_target": "#pb-1366",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00350",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Die vier Häupter des Janus werden ausdrücklich genannt und als Jahreszeiten gedeutet."
+  },
+  {
+    "case_id": "ind-042",
+    "entry_id": "idx-0710",
+    "original_target": "#pb-1416",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00564",
+        "original_rank": null
+      },
+      {
+        "unit_id": "src-00565",
+        "original_rank": null
+      },
+      {
+        "unit_id": "src-00566",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Zwei unmittelbare Juno-Beschreibungen auf S. 64–65 sowie die Juno-ähnliche Gestalt bei Apulejus; die ersten beiden fehlen in der Kandidatenliste."
+  },
+  {
+    "case_id": "ind-046",
+    "entry_id": "idx-0831",
+    "original_target": "#pb-1427",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00609",
+        "original_rank": 2
+      },
+      {
+        "unit_id": "src-00610",
+        "original_rank": 5
+      },
+      {
+        "unit_id": "src-00611",
+        "original_rank": 6
+      },
+      {
+        "unit_id": "src-00612",
+        "original_rank": 7
+      },
+      {
+        "unit_id": "src-00613",
+        "original_rank": 4
+      },
+      {
+        "unit_id": "src-00614",
+        "original_rank": 8
+      },
+      {
+        "unit_id": "src-00615",
+        "original_rank": 9
+      },
+      {
+        "unit_id": "src-00616",
+        "original_rank": 10
+      },
+      {
+        "unit_id": "src-00617",
+        "original_rank": 11
+      }
+    ],
+    "reason": "Darstellung der Magna Mater mit Krone, Schild und Löwen sowie Wagen und zugehörige Deutungen samt Zitaten und Übersetzungen."
+  },
+  {
+    "case_id": "ind-047",
+    "entry_id": "idx-0860",
+    "original_target": "#pb-1496",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00936",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Plinius schreibt die Herkunft der Mäuse den Vertrocknungen zu."
+  },
+  {
+    "case_id": "ind-050",
+    "entry_id": "idx-0947",
+    "original_target": "#pb-1369",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00360",
+        "original_rank": 5
+      },
+      {
+        "unit_id": "src-00361",
+        "original_rank": 1
+      },
+      {
+        "unit_id": "src-00362",
+        "original_rank": 2
+      }
+    ],
+    "reason": "Lateinische und deutsche Verse über die Musen sowie ihre Kronen und kreisförmige Darstellung."
+  },
+  {
+    "case_id": "ind-053",
+    "entry_id": "idx-1084",
+    "original_target": "#d1450.1",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00710",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Pluto wird ausdrücklich als Gott der Hölle und Herrscher über die vom Leib befreiten Seelen bezeichnet."
+  },
+  {
+    "case_id": "ind-055",
+    "entry_id": "idx-1159",
+    "original_target": "#pb-1401",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00516",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Hieronymus berichtet von der Begegnung des Antonius mit einem Wesen, das sich den Faunen und Satyrn zurechnet."
+  },
+  {
+    "case_id": "ind-057",
+    "entry_id": "idx-1303",
+    "original_target": "#pb-1364",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00346",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Janus wird die Hut und Wacht der Himmelstüren zugeeignet; der Schlüssel symbolisiert das Auf- und Zuschließen."
+  },
+  {
+    "case_id": "ind-059",
+    "entry_id": "idx-1322",
+    "original_target": "#pb-1379",
+    "status": "approved",
+    "selected_units": [
+      {
+        "unit_id": "src-00399",
+        "original_rank": 1
+      }
+    ],
+    "reason": "Der Absatz beschreibt Vorbereitung, Befragung und Rückkehr beim Orakel des Trophonius."
+  }
+]

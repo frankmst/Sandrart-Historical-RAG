@@ -1,0 +1,1285 @@
+{
+  "source": "Joachim von Sandrart, Iconologia Deorum (1680)",
+  "source_sha256": "030a698a8b8a194bc0b0cdd3e8df75695971f5911af9e319ed9612f7b2baef12",
+  "reference_status": "initial non-exhaustive manually selected evidence; independent review pending",
+  "questions": [
+    {
+      "id": "q001",
+      "category": "faktenwissen",
+      "question": "Womit wurde Jupiter als Kind ernährt?",
+      "expected_answer": "Mit Ziegenmilch und wildem Honig.",
+      "references": [
+        {
+          "unit_id": "src-00163",
+          "start_char": 149,
+          "end_char_exclusive": 221,
+          "start_word": 24,
+          "end_word_exclusive": 35,
+          "pages": [
+            {
+              "scan": "#f0040",
+              "label": "TA 1680, Iconologia Deorum, Erklärung der Kupfer [IV]",
+              "printed_page": null,
+              "xml_id": "pb-1333",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=40"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q002",
+      "category": "faktenwissen",
+      "question": "Wie wurde beim Fackellauf zu Ehren des Prometheus der Sieg bestimmt?",
+      "expected_answer": "Die Läufer mussten die Fackel brennend bis zum Stadteingang bringen.",
+      "references": [
+        {
+          "unit_id": "src-00311",
+          "start_char": 369,
+          "end_char_exclusive": 452,
+          "start_word": 58,
+          "end_word_exclusive": 72,
+          "pages": [
+            {
+              "scan": "#f0058",
+              "label": "TA 1680, Iconologia Deorum, S. 6",
+              "printed_page": 6,
+              "xml_id": "pb-1351",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=58"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q003",
+      "category": "faktenwissen",
+      "question": "Wie entstand Pans Pfeife aus der Nymphe Syringa?",
+      "expected_answer": "Sie wurde in Rohr verwandelt, aus dem Pan eine Pfeife machte.",
+      "references": [
+        {
+          "unit_id": "src-00518",
+          "start_char": 422,
+          "end_char_exclusive": 526,
+          "start_word": 68,
+          "end_word_exclusive": 84,
+          "pages": [
+            {
+              "scan": "#f0112",
+              "label": "TA 1680, Iconologia Deorum, S. 52",
+              "printed_page": 52,
+              "xml_id": "pb-1401",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=112"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q004",
+      "category": "faktenwissen",
+      "question": "Wie konnte man Proteus dazu bringen, Fragen zu beantworten?",
+      "expected_answer": "Man musste ihn binden und bis zur Rückkehr seiner ursprünglichen Gestalt festhalten.",
+      "references": [
+        {
+          "unit_id": "src-00679",
+          "start_char": 267,
+          "end_char_exclusive": 388,
+          "start_word": 38,
+          "end_word_exclusive": 58,
+          "pages": [
+            {
+              "scan": "#f0159",
+              "label": "TA 1680, Iconologia Deorum, S. 91",
+              "printed_page": 91,
+              "xml_id": "pb-1444",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=159"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q005",
+      "category": "faktenwissen",
+      "question": "In welchem Körperteil trug Jupiter Bacchus vor dessen Geburt?",
+      "expected_answer": "Im Oberschenkel.",
+      "references": [
+        {
+          "unit_id": "src-00541",
+          "start_char": 523,
+          "end_char_exclusive": 564,
+          "start_word": 76,
+          "end_word_exclusive": 82,
+          "pages": [
+            {
+              "scan": "#f0119",
+              "label": "TA 1680, Iconologia Deorum, S. 59",
+              "printed_page": 59,
+              "xml_id": "pb-1408",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=119"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q006",
+      "category": "faktenwissen",
+      "question": "Welche Opfergabe brachten die Verehrer des Cephisus dar?",
+      "expected_answer": "Ihr abgeschnittenes Haar.",
+      "references": [
+        {
+          "unit_id": "src-00195",
+          "start_char": 72,
+          "end_char_exclusive": 134,
+          "start_word": 13,
+          "end_word_exclusive": 22,
+          "pages": [
+            {
+              "scan": "#f0043",
+              "label": "TA 1680, Iconologia Deorum, Erklärung der Kupfer [VII]",
+              "printed_page": null,
+              "xml_id": "pb-1336",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=43"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q007",
+      "category": "faktenwissen",
+      "question": "Warum ergriff Hercules den Dreifuß des Orakels von Delphi?",
+      "expected_answer": "Die Priesterin wollte ihm nicht antworten.",
+      "references": [
+        {
+          "unit_id": "src-00870",
+          "start_char": 335,
+          "end_char_exclusive": 433,
+          "start_word": 54,
+          "end_word_exclusive": 67,
+          "pages": [
+            {
+              "scan": "#f0198",
+              "label": "TA 1680, Iconologia Deorum, S. 124",
+              "printed_page": 124,
+              "xml_id": "pb-1480",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=198"
+            },
+            {
+              "scan": "#f0199",
+              "label": "TA 1680, Iconologia Deorum, S. 125",
+              "printed_page": 125,
+              "xml_id": "pb-1481",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=199"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q008",
+      "category": "faktenwissen",
+      "question": "Welches Geschenk Hierons behielten die Römer nach der Schlacht von Cannae?",
+      "expected_answer": "Eine goldene Victoria.",
+      "references": [
+        {
+          "unit_id": "src-00974",
+          "start_char": 257,
+          "end_char_exclusive": 463,
+          "start_word": 41,
+          "end_word_exclusive": 71,
+          "pages": [
+            {
+              "scan": "#f0223",
+              "label": "TA 1680, Iconologia Deorum, S. 143",
+              "printed_page": 143,
+              "xml_id": "pb-1502",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=223"
+            },
+            {
+              "scan": "#f0224",
+              "label": "TA 1680, Iconologia Deorum, S. 144",
+              "printed_page": 144,
+              "xml_id": "pb-1503",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=224"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q009",
+      "category": "faktenwissen",
+      "question": "In welchen Baum wurde Pytis nach der Überlieferung verwandelt?",
+      "expected_answer": "In eine Fichte.",
+      "references": [
+        {
+          "unit_id": "src-00518",
+          "start_char": 28,
+          "end_char_exclusive": 297,
+          "start_word": 5,
+          "end_word_exclusive": 47,
+          "pages": [
+            {
+              "scan": "#f0112",
+              "label": "TA 1680, Iconologia Deorum, S. 52",
+              "printed_page": 52,
+              "xml_id": "pb-1401",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=112"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q010",
+      "category": "faktenwissen",
+      "question": "Wen bestraft Anteros nach Sandrarts Erklärung?",
+      "expected_answer": "Menschen, die empfangene Liebe nicht erwidern.",
+      "references": [
+        {
+          "unit_id": "src-01162",
+          "start_char": 164,
+          "end_char_exclusive": 253,
+          "start_word": 27,
+          "end_word_exclusive": 39,
+          "pages": [
+            {
+              "scan": "#f0263",
+              "label": "TA 1680, Iconologia Deorum, S. 173",
+              "printed_page": 173,
+              "xml_id": "pb-1537",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=263"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q011",
+      "category": "ikonografie",
+      "question": "Welche Gegenstände hält Jupiter auf der beschriebenen Platte in seinen Händen?",
+      "expected_answer": "Rechts einen Donnerkeil, links einen Regimentsstab.",
+      "references": [
+        {
+          "unit_id": "src-00155",
+          "start_char": 96,
+          "end_char_exclusive": 177,
+          "start_word": 12,
+          "end_word_exclusive": 24,
+          "pages": [
+            {
+              "scan": "#f0039",
+              "label": "TA 1680, Iconologia Deorum, Erklärung der Kupfer [III]",
+              "printed_page": null,
+              "xml_id": "pb-1332",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=39"
+            },
+            {
+              "scan": "#f0040",
+              "label": "TA 1680, Iconologia Deorum, Erklärung der Kupfer [IV]",
+              "printed_page": null,
+              "xml_id": "pb-1333",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=40"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q012",
+      "category": "ikonografie",
+      "question": "Von welchen Tieren wird die Muschel des Neptun gezogen?",
+      "expected_answer": "Von zwei Seepferden oder zwei Fischen.",
+      "references": [
+        {
+          "unit_id": "src-00187",
+          "start_char": 250,
+          "end_char_exclusive": 322,
+          "start_word": 38,
+          "end_word_exclusive": 49,
+          "pages": [
+            {
+              "scan": "#f0043",
+              "label": "TA 1680, Iconologia Deorum, Erklärung der Kupfer [VII]",
+              "printed_page": null,
+              "xml_id": "pb-1336",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=43"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q013",
+      "category": "ikonografie",
+      "question": "Auf welche Tiere zeigt die geflügelte Diana auf dem Kasten des Cypselus?",
+      "expected_answer": "Rechts auf einen Leoparden, links auf einen Löwen.",
+      "references": [
+        {
+          "unit_id": "src-00449",
+          "start_char": 295,
+          "end_char_exclusive": 379,
+          "start_word": 45,
+          "end_word_exclusive": 60,
+          "pages": [
+            {
+              "scan": "#f0098",
+              "label": "TA 1680, Iconologia Deorum, S. 40",
+              "printed_page": 40,
+              "xml_id": "pb-1388",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=98"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q014",
+      "category": "ikonografie",
+      "question": "Was trägt Hymenaeus in der rechten und linken Hand?",
+      "expected_answer": "Eine Fackel und eine gelbe Decke namens Flammeum.",
+      "references": [
+        {
+          "unit_id": "src-00587",
+          "start_char": 66,
+          "end_char_exclusive": 161,
+          "start_word": 10,
+          "end_word_exclusive": 27,
+          "pages": [
+            {
+              "scan": "#f0133",
+              "label": "TA 1680, Iconologia Deorum, S. 71",
+              "printed_page": 71,
+              "xml_id": "pb-1421",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=133"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q015",
+      "category": "ikonografie",
+      "question": "Wie viele Pferde hat Plutos Wagen nach der zuerst genannten Darstellung und welche Farbe haben sie?",
+      "expected_answer": "Vier schwarze Pferde.",
+      "references": [
+        {
+          "unit_id": "src-00727",
+          "start_char": 23,
+          "end_char_exclusive": 73,
+          "start_word": 4,
+          "end_word_exclusive": 11,
+          "pages": [
+            {
+              "scan": "#f0172",
+              "label": "TA 1680, Iconologia Deorum, S. 100",
+              "printed_page": 100,
+              "xml_id": "pb-1455",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=172"
+            },
+            {
+              "scan": "#f0173",
+              "label": "TA 1680, Iconologia Deorum, S. 101",
+              "printed_page": 101,
+              "xml_id": "pb-1456",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=173"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q016",
+      "category": "ikonografie",
+      "question": "Welcher Vogel konnte auf Minervas Helm dargestellt werden?",
+      "expected_answer": "Ein Hahn.",
+      "references": [
+        {
+          "unit_id": "src-00883",
+          "start_char": 31,
+          "end_char_exclusive": 81,
+          "start_word": 4,
+          "end_word_exclusive": 14,
+          "pages": [
+            {
+              "scan": "#f0203",
+              "label": "TA 1680, Iconologia Deorum, S. 127",
+              "printed_page": 127,
+              "xml_id": "pb-1484",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=203"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q017",
+      "category": "ikonografie",
+      "question": "Wie sind die Haare der personifizierten Gelegenheit gestaltet?",
+      "expected_answer": "Vorn lange Haare über der Stirn, hinten kahl.",
+      "references": [
+        {
+          "unit_id": "src-01139",
+          "start_char": 119,
+          "end_char_exclusive": 206,
+          "start_word": 19,
+          "end_word_exclusive": 34,
+          "pages": [
+            {
+              "scan": "#f0256",
+              "label": "TA 1680, Iconologia Deorum, S. 168",
+              "printed_page": 168,
+              "xml_id": "pb-1531",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=256"
+            },
+            {
+              "scan": "#f0257",
+              "label": "TA 1680, Iconologia Deorum, S. 169",
+              "printed_page": 169,
+              "xml_id": "pb-1532",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=257"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q018",
+      "category": "ikonografie",
+      "question": "Welche Tiere hält der Knabe auf der beschriebenen Anteros-Statue?",
+      "expected_answer": "Zwei einander in die Köpfe beißende Hähne.",
+      "references": [
+        {
+          "unit_id": "src-01162",
+          "start_char": 504,
+          "end_char_exclusive": 566,
+          "start_word": 77,
+          "end_word_exclusive": 87,
+          "pages": [
+            {
+              "scan": "#f0263",
+              "label": "TA 1680, Iconologia Deorum, S. 173",
+              "printed_page": 173,
+              "xml_id": "pb-1537",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=263"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q019",
+      "category": "ikonografie",
+      "question": "Welche Flügel werden den Horen zugeschrieben?",
+      "expected_answer": "Flügel wie Schmetterlinge.",
+      "references": [
+        {
+          "unit_id": "src-01300",
+          "start_char": 545,
+          "end_char_exclusive": 595,
+          "start_word": 77,
+          "end_word_exclusive": 83,
+          "pages": [
+            {
+              "scan": "#f0295",
+              "label": "TA 1680, Iconologia Deorum, S. 195",
+              "printed_page": 195,
+              "xml_id": "pb-1564",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=295"
+            },
+            {
+              "scan": "#f0296",
+              "label": "TA 1680, Iconologia Deorum, S. 196",
+              "printed_page": 196,
+              "xml_id": "pb-1565",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=296"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q020",
+      "category": "ikonografie",
+      "question": "Was hielten die Alten der Gerechtigkeit in die linke Hand?",
+      "expected_answer": "Eine im Gleichgewicht hängende Waagschale.",
+      "references": [
+        {
+          "unit_id": "src-01560",
+          "start_char": 304,
+          "end_char_exclusive": 373,
+          "start_word": 48,
+          "end_word_exclusive": 60,
+          "pages": [
+            {
+              "scan": "#f0340",
+              "label": "TA 1680, Iconologia Deorum, S. 210",
+              "printed_page": 210,
+              "xml_id": "pb-1594",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=340"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q021",
+      "category": "symbolik",
+      "question": "Was bedeutet die Schlange, die bei Demogorgon in ihren eigenen Schwanz beißt?",
+      "expected_answer": "Das Jahr und seinen endlosen Umlauf.",
+      "references": [
+        {
+          "unit_id": "src-00139",
+          "start_char": 151,
+          "end_char_exclusive": 246,
+          "start_word": 24,
+          "end_word_exclusive": 37,
+          "pages": [
+            {
+              "scan": "#f0038",
+              "label": "TA 1680, Iconologia Deorum, Erklärung der Kupfer [II]",
+              "printed_page": null,
+              "xml_id": "pb-1331",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=38"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q022",
+      "category": "symbolik",
+      "question": "Was bedeutet Apollos gelbes Haar?",
+      "expected_answer": "Die leuchtenden Sonnenstrahlen.",
+      "references": [
+        {
+          "unit_id": "src-00357",
+          "start_char": 26,
+          "end_char_exclusive": 97,
+          "start_word": 5,
+          "end_word_exclusive": 15,
+          "pages": [
+            {
+              "scan": "#f0077",
+              "label": "TA 1680, Iconologia Deorum, S. 21",
+              "printed_page": 21,
+              "xml_id": "pb-1368",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=77"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q023",
+      "category": "symbolik",
+      "question": "Was symbolisiert der Caduceus des Mercurius?",
+      "expected_answer": "Eintracht, Vereinigung und Frieden.",
+      "references": [
+        {
+          "unit_id": "src-00211",
+          "start_char": 217,
+          "end_char_exclusive": 291,
+          "start_word": 29,
+          "end_word_exclusive": 38,
+          "pages": [
+            {
+              "scan": "#f0045",
+              "label": "TA 1680, Iconologia Deorum, Erklärung der Kupfer [IX]",
+              "printed_page": null,
+              "xml_id": "pb-1338",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=45"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q024",
+      "category": "symbolik",
+      "question": "Was symbolisiert der Löwe in der kurzen Erklärung zum Herrscher?",
+      "expected_answer": "Einen Herrscher und König.",
+      "references": [
+        {
+          "unit_id": "src-01351",
+          "start_char": 0,
+          "end_char_exclusive": 55,
+          "start_word": 0,
+          "end_word_exclusive": 9,
+          "pages": [
+            {
+              "scan": "#f0331",
+              "label": "TA 1680, Iconologia Deorum, S. 201",
+              "printed_page": 201,
+              "xml_id": "pb-1585",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=331"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q025",
+      "category": "symbolik",
+      "question": "Welchem Sinn wird der Hirsch zugeordnet?",
+      "expected_answer": "Dem Gehör.",
+      "references": [
+        {
+          "unit_id": "src-01384",
+          "start_char": 0,
+          "end_char_exclusive": 36,
+          "start_word": 0,
+          "end_word_exclusive": 7,
+          "pages": [
+            {
+              "scan": "#f0333",
+              "label": "TA 1680, Iconologia Deorum, S. 203",
+              "printed_page": 203,
+              "xml_id": "pb-1587",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=333"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q026",
+      "category": "symbolik",
+      "question": "Was bedeutet der Tiger, der Pferde tötet?",
+      "expected_answer": "Rache.",
+      "references": [
+        {
+          "unit_id": "src-01417",
+          "start_char": 12,
+          "end_char_exclusive": 69,
+          "start_word": 2,
+          "end_word_exclusive": 12,
+          "pages": [
+            {
+              "scan": "#f0334",
+              "label": "TA 1680, Iconologia Deorum, S. 204",
+              "printed_page": 204,
+              "xml_id": "pb-1588",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=334"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q027",
+      "category": "symbolik",
+      "question": "Welche Eigenschaft symbolisiert der Papagei?",
+      "expected_answer": "Wohlredenheit.",
+      "references": [
+        {
+          "unit_id": "src-01483",
+          "start_char": 0,
+          "end_char_exclusive": 64,
+          "start_word": 0,
+          "end_word_exclusive": 9,
+          "pages": [
+            {
+              "scan": "#f0337",
+              "label": "TA 1680, Iconologia Deorum, S. 207",
+              "printed_page": 207,
+              "xml_id": "pb-1591",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=337"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q028",
+      "category": "symbolik",
+      "question": "Welche menschliche Eigenschaft kann das Viereck neben Redlichkeit darstellen?",
+      "expected_answer": "Standhaftigkeit.",
+      "references": [
+        {
+          "unit_id": "src-01538",
+          "start_char": 258,
+          "end_char_exclusive": 323,
+          "start_word": 37,
+          "end_word_exclusive": 46,
+          "pages": [
+            {
+              "scan": "#f0339",
+              "label": "TA 1680, Iconologia Deorum, S. 209",
+              "printed_page": 209,
+              "xml_id": "pb-1593",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=339"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q029",
+      "category": "symbolik",
+      "question": "Was bezeichnet der Dreizack in der Sinnbildlehre?",
+      "expected_answer": "Das Meer.",
+      "references": [
+        {
+          "unit_id": "src-01582",
+          "start_char": 0,
+          "end_char_exclusive": 58,
+          "start_word": 0,
+          "end_word_exclusive": 10,
+          "pages": [
+            {
+              "scan": "#f0341",
+              "label": "TA 1680, Iconologia Deorum, S. 211",
+              "printed_page": 211,
+              "xml_id": "pb-1595",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=341"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q030",
+      "category": "symbolik",
+      "question": "Was versinnbildlicht das Rohr?",
+      "expected_answer": "Menschliche Schwachheit und Wankelmut.",
+      "references": [
+        {
+          "unit_id": "src-01622",
+          "start_char": 0,
+          "end_char_exclusive": 63,
+          "start_word": 0,
+          "end_word_exclusive": 9,
+          "pages": [
+            {
+              "scan": "#f0342",
+              "label": "TA 1680, Iconologia Deorum, S. 212",
+              "printed_page": 212,
+              "xml_id": "pb-1596",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=342"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q031",
+      "category": "zusammenhaenge",
+      "question": "Wie unterscheiden sich Jupiter und Pan in ihrer Bedeutung als Regenten der Welt?",
+      "expected_answer": "Jupiter steht für göttliche Unbeweglichkeit und Vorsehung, Pan für die Bewegung der Welt.",
+      "references": [
+        {
+          "unit_id": "src-00155",
+          "start_char": 321,
+          "end_char_exclusive": 411,
+          "start_word": 47,
+          "end_word_exclusive": 60,
+          "pages": [
+            {
+              "scan": "#f0039",
+              "label": "TA 1680, Iconologia Deorum, Erklärung der Kupfer [III]",
+              "printed_page": null,
+              "xml_id": "pb-1332",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=39"
+            },
+            {
+              "scan": "#f0040",
+              "label": "TA 1680, Iconologia Deorum, Erklärung der Kupfer [IV]",
+              "printed_page": null,
+              "xml_id": "pb-1333",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=40"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q032",
+      "category": "zusammenhaenge",
+      "question": "Warum eignet sich die Schlange als Zeichen der Gesundheit bei Apollo und Aesculapius?",
+      "expected_answer": "Weil sie jährlich ihre Haut ablegt und sich dadurch scheinbar verjüngt.",
+      "references": [
+        {
+          "unit_id": "src-00147",
+          "start_char": 167,
+          "end_char_exclusive": 255,
+          "start_word": 22,
+          "end_word_exclusive": 35,
+          "pages": [
+            {
+              "scan": "#f0039",
+              "label": "TA 1680, Iconologia Deorum, Erklärung der Kupfer [III]",
+              "printed_page": null,
+              "xml_id": "pb-1332",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=39"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q033",
+      "category": "zusammenhaenge",
+      "question": "Welche Aufgabe hatten die Vestalinnen in Vestas Tempel?",
+      "expected_answer": "Das ewige Feuer am Brennen halten und sein Erlöschen verhindern.",
+      "references": [
+        {
+          "unit_id": "src-00179",
+          "start_char": 289,
+          "end_char_exclusive": 375,
+          "start_word": 41,
+          "end_word_exclusive": 55,
+          "pages": [
+            {
+              "scan": "#f0042",
+              "label": "TA 1680, Iconologia Deorum, Erklärung der Kupfer [VI]",
+              "printed_page": null,
+              "xml_id": "pb-1335",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=42"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q034",
+      "category": "zusammenhaenge",
+      "question": "Wie verbindet Sandrart die Erfindung des Getreideanbaus durch Ceres mit der Entstehung von Städten?",
+      "expected_answer": "Die Menschen gaben ihr wildes Leben auf, siedelten zusammen und halfen einander.",
+      "references": [
+        {
+          "unit_id": "src-00633",
+          "start_char": 447,
+          "end_char_exclusive": 549,
+          "start_word": 69,
+          "end_word_exclusive": 85,
+          "pages": [
+            {
+              "scan": "#f0143",
+              "label": "TA 1680, Iconologia Deorum, S. 79",
+              "printed_page": 79,
+              "xml_id": "pb-1430",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=143"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q035",
+      "category": "zusammenhaenge",
+      "question": "Warum wird der Eridanus mit einem Ochsengesicht dargestellt?",
+      "expected_answer": "Sein Geräusch ähnelt dem Brüllen eines Ochsen, seine Ufer sind wie Hörner gekrümmt.",
+      "references": [
+        {
+          "unit_id": "src-00701",
+          "start_char": 78,
+          "end_char_exclusive": 215,
+          "start_word": 10,
+          "end_word_exclusive": 33,
+          "pages": [
+            {
+              "scan": "#f0163",
+              "label": "TA 1680, Iconologia Deorum, S. 93",
+              "printed_page": 93,
+              "xml_id": "pb-1447",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=163"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q036",
+      "category": "zusammenhaenge",
+      "question": "Welchen Zusammenhang stellt Sandrart zwischen den Fackeln der Furien und menschlichen Leidenschaften her?",
+      "expected_answer": "Die Fackeln stehen für die durch verderbte Affekte entzündeten Begierden.",
+      "references": [
+        {
+          "unit_id": "src-00740",
+          "start_char": 118,
+          "end_char_exclusive": 204,
+          "start_word": 19,
+          "end_word_exclusive": 31,
+          "pages": [
+            {
+              "scan": "#f0175",
+              "label": "TA 1680, Iconologia Deorum, S. 103",
+              "printed_page": 103,
+              "xml_id": "pb-1458",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=175"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q037",
+      "category": "zusammenhaenge",
+      "question": "Wie begründet Sandrart die Verbindung zwischen der Vergänglichkeit der Rosen und der Wollust?",
+      "expected_answer": "Die Schönheit der Rosen vergeht ebenso schnell wie die Wollust.",
+      "references": [
+        {
+          "unit_id": "src-01231",
+          "start_char": 297,
+          "end_char_exclusive": 424,
+          "start_word": 42,
+          "end_word_exclusive": 62,
+          "pages": [
+            {
+              "scan": "#f0282",
+              "label": "TA 1680, Iconologia Deorum, S. 186",
+              "printed_page": 186,
+              "xml_id": "pb-1553",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=282"
+            },
+            {
+              "scan": "#f0283",
+              "label": "TA 1680, Iconologia Deorum, S. 187",
+              "printed_page": 187,
+              "xml_id": "pb-1554",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=283"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q038",
+      "category": "zusammenhaenge",
+      "question": "Welche Beziehung haben die Horen zu Apollo und den Jahreszeiten?",
+      "expected_answer": "Sie stehen für die vier Jahreszeiten und begleiten Apollo beziehungsweise die Sonne.",
+      "references": [
+        {
+          "unit_id": "src-01300",
+          "start_char": 145,
+          "end_char_exclusive": 269,
+          "start_word": 22,
+          "end_word_exclusive": 39,
+          "pages": [
+            {
+              "scan": "#f0295",
+              "label": "TA 1680, Iconologia Deorum, S. 195",
+              "printed_page": 195,
+              "xml_id": "pb-1564",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=295"
+            },
+            {
+              "scan": "#f0296",
+              "label": "TA 1680, Iconologia Deorum, S. 196",
+              "printed_page": 196,
+              "xml_id": "pb-1565",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=296"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q039",
+      "category": "zusammenhaenge",
+      "question": "Warum steht der Doppelkopf des Janus für Weisheit?",
+      "expected_answer": "Der Weise blickt voraus und denkt über Vergangenes nach.",
+      "references": [
+        {
+          "unit_id": "src-01516",
+          "start_char": 104,
+          "end_char_exclusive": 237,
+          "start_word": 15,
+          "end_word_exclusive": 35,
+          "pages": [
+            {
+              "scan": "#f0338",
+              "label": "TA 1680, Iconologia Deorum, S. 208",
+              "printed_page": 208,
+              "xml_id": "pb-1592",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=338"
+            },
+            {
+              "scan": "#f0339",
+              "label": "TA 1680, Iconologia Deorum, S. 209",
+              "printed_page": 209,
+              "xml_id": "pb-1593",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=339"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q040",
+      "category": "zusammenhaenge",
+      "question": "Warum konnte ein Kranz aus Eichenlaub mit Eicheln als Auszeichnung verliehen werden?",
+      "expected_answer": "Für die Rettung von Bürgern aus Lebensgefahr im Krieg.",
+      "references": [
+        {
+          "unit_id": "src-01604",
+          "start_char": 95,
+          "end_char_exclusive": 192,
+          "start_word": 14,
+          "end_word_exclusive": 29,
+          "pages": [
+            {
+              "scan": "#f0341",
+              "label": "TA 1680, Iconologia Deorum, S. 211",
+              "printed_page": 211,
+              "xml_id": "pb-1595",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=341"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q041",
+      "category": "alltagssprache",
+      "question": "Welches Tier passt als Bild für einen Richter, der selbst schlimmer handelt als die Menschen, die er bestraft?",
+      "expected_answer": "Die Katze.",
+      "references": [
+        {
+          "unit_id": "src-01438",
+          "start_char": 0,
+          "end_char_exclusive": 188,
+          "start_word": 0,
+          "end_word_exclusive": 31,
+          "pages": [
+            {
+              "scan": "#f0335",
+              "label": "TA 1680, Iconologia Deorum, S. 205",
+              "printed_page": 205,
+              "xml_id": "pb-1589",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=335"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q042",
+      "category": "alltagssprache",
+      "question": "Welches Tier steht für jemanden, der jedem nur sagt, was er hören möchte?",
+      "expected_answer": "Das Chamäleon.",
+      "references": [
+        {
+          "unit_id": "src-01507",
+          "start_char": 0,
+          "end_char_exclusive": 140,
+          "start_word": 0,
+          "end_word_exclusive": 23,
+          "pages": [
+            {
+              "scan": "#f0338",
+              "label": "TA 1680, Iconologia Deorum, S. 208",
+              "printed_page": 208,
+              "xml_id": "pb-1592",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=338"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q043",
+      "category": "alltagssprache",
+      "question": "Wie kann man ein Vorhaben darstellen, das keinen festen Halt hat?",
+      "expected_answer": "Durch einen auf Wasser stehenden Fuß.",
+      "references": [
+        {
+          "unit_id": "src-01530",
+          "start_char": 0,
+          "end_char_exclusive": 102,
+          "start_word": 0,
+          "end_word_exclusive": 14,
+          "pages": [
+            {
+              "scan": "#f0339",
+              "label": "TA 1680, Iconologia Deorum, S. 209",
+              "printed_page": 209,
+              "xml_id": "pb-1593",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=339"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q044",
+      "category": "alltagssprache",
+      "question": "Wie lässt sich im Bild ein gewaltsamer von einem natürlichen Tod unterscheiden?",
+      "expected_answer": "Eine ausgelöschte Fackel steht für gewaltsamen Tod, ein von selbst erlöschendes Licht für natürlichen Tod.",
+      "references": [
+        {
+          "unit_id": "src-01576",
+          "start_char": 116,
+          "end_char_exclusive": 340,
+          "start_word": 18,
+          "end_word_exclusive": 53,
+          "pages": [
+            {
+              "scan": "#f0341",
+              "label": "TA 1680, Iconologia Deorum, S. 211",
+              "printed_page": 211,
+              "xml_id": "pb-1595",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=341"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q045",
+      "category": "alltagssprache",
+      "question": "Welches Tier eignet sich als Bild für einen Lehrer, der mutig über die Menschen wacht und ihre Fehler tadelt?",
+      "expected_answer": "Der Hund.",
+      "references": [
+        {
+          "unit_id": "src-01373",
+          "start_char": 0,
+          "end_char_exclusive": 170,
+          "start_word": 0,
+          "end_word_exclusive": 26,
+          "pages": [
+            {
+              "scan": "#f0332",
+              "label": "TA 1680, Iconologia Deorum, S. 202",
+              "printed_page": 202,
+              "xml_id": "pb-1586",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=332"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q046",
+      "category": "alltagssprache",
+      "question": "Welches Lasttier steht auch für einen geduldigen und tugendhaften Menschen?",
+      "expected_answer": "Das Kamel.",
+      "references": [
+        {
+          "unit_id": "src-01428",
+          "start_char": 233,
+          "end_char_exclusive": 406,
+          "start_word": 37,
+          "end_word_exclusive": 65,
+          "pages": [
+            {
+              "scan": "#f0335",
+              "label": "TA 1680, Iconologia Deorum, S. 205",
+              "printed_page": 205,
+              "xml_id": "pb-1589",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=335"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q047",
+      "category": "alltagssprache",
+      "question": "Welches Meerestier dient als Bild für besonders große Geschwindigkeit?",
+      "expected_answer": "Der Delfin.",
+      "references": [
+        {
+          "unit_id": "src-01505",
+          "start_char": 0,
+          "end_char_exclusive": 110,
+          "start_word": 0,
+          "end_word_exclusive": 14,
+          "pages": [
+            {
+              "scan": "#f0338",
+              "label": "TA 1680, Iconologia Deorum, S. 208",
+              "printed_page": 208,
+              "xml_id": "pb-1592",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=338"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q048",
+      "category": "alltagssprache",
+      "question": "Welche Begleiterin zeigt, was zurückbleibt, wenn man eine günstige Chance verstreichen lässt?",
+      "expected_answer": "Die Reue.",
+      "references": [
+        {
+          "unit_id": "src-01139",
+          "start_char": 246,
+          "end_char_exclusive": 408,
+          "start_word": 41,
+          "end_word_exclusive": 66,
+          "pages": [
+            {
+              "scan": "#f0256",
+              "label": "TA 1680, Iconologia Deorum, S. 168",
+              "printed_page": 168,
+              "xml_id": "pb-1531",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=256"
+            },
+            {
+              "scan": "#f0257",
+              "label": "TA 1680, Iconologia Deorum, S. 169",
+              "printed_page": 169,
+              "xml_id": "pb-1532",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=257"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q049",
+      "category": "alltagssprache",
+      "question": "Wie kann man verhinderte Freude mit Weinreben und Gemüse darstellen?",
+      "expected_answer": "Eine Weinrebe oder Traube zwischen zwei Kohlstauden.",
+      "references": [
+        {
+          "unit_id": "src-01626",
+          "start_char": 0,
+          "end_char_exclusive": 89,
+          "start_word": 0,
+          "end_word_exclusive": 11,
+          "pages": [
+            {
+              "scan": "#f0342",
+              "label": "TA 1680, Iconologia Deorum, S. 212",
+              "printed_page": 212,
+              "xml_id": "pb-1596",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=342"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q050",
+      "category": "alltagssprache",
+      "question": "Welcher Gegenstand steht neben dem Leben auch für nächtliches Arbeiten und Wachsamkeit?",
+      "expected_answer": "Die Lampe.",
+      "references": [
+        {
+          "unit_id": "src-01576",
+          "start_char": 341,
+          "end_char_exclusive": 424,
+          "start_word": 53,
+          "end_word_exclusive": 66,
+          "pages": [
+            {
+              "scan": "#f0341",
+              "label": "TA 1680, Iconologia Deorum, S. 211",
+              "printed_page": 211,
+              "xml_id": "pb-1595",
+              "url": "https://www.deutschestextarchiv.de/book/view/sandrart_iconologia_1680?p=341"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "original_benchmark_sha256": "d63eba54ead4c8fdcd369aade4f83e90cc5fa50c6dab353ccf0ec6bf22aacf01"
+}

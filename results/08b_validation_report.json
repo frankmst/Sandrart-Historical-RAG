@@ -1,0 +1,149 @@
+{
+  "richtigkeit": {
+    "n": 60,
+    "agreement": 0.8333333333333334,
+    "kappa": 0.8111047510017172,
+    "human_counts": {
+      "2": 24,
+      "0": 31,
+      "1": 5
+    },
+    "judge_counts": {
+      "1": 10,
+      "0": 29,
+      "2": 21
+    },
+    "pairs": {
+      "(2, 1)": 4,
+      "(0, 0)": 27,
+      "(2, 2)": 20,
+      "(1, 0)": 2,
+      "(1, 1)": 3,
+      "(0, 1)": 3,
+      "(0, 2)": 1
+    }
+  },
+  "vollstaendigkeit": {
+    "n": 60,
+    "agreement": 0.8666666666666667,
+    "kappa": 0.8639455782312925,
+    "human_counts": {
+      "2": 24,
+      "0": 30,
+      "1": 6
+    },
+    "judge_counts": {
+      "2": 24,
+      "0": 30,
+      "1": 6
+    },
+    "pairs": {
+      "(2, 2)": 22,
+      "(0, 0)": 28,
+      "(1, 0)": 2,
+      "(2, 1)": 2,
+      "(1, 1)": 2,
+      "(1, 2)": 2,
+      "(0, 1)": 2
+    }
+  },
+  "quellenbindung": {
+    "n": 54,
+    "agreement": 0.6666666666666666,
+    "kappa": 0.5431472081218274,
+    "human_counts": {
+      "2": 29,
+      "1": 13,
+      "0": 12
+    },
+    "judge_counts": {
+      "1": 15,
+      "2": 30,
+      "0": 9
+    },
+    "pairs": {
+      "(2, 1)": 7,
+      "(1, 2)": 6,
+      "(2, 2)": 22,
+      "(1, 1)": 6,
+      "(0, 0)": 8,
+      "(0, 2)": 2,
+      "(1, 0)": 1,
+      "(0, 1)": 2
+    }
+  },
+  "halluzination": {
+    "n": 60,
+    "agreement": 0.8,
+    "kappa": 0.5390524967989756,
+    "human_counts": {
+      "False": 47,
+      "True": 13
+    },
+    "judge_counts": {
+      "True": 23,
+      "False": 37
+    },
+    "pairs": {
+      "(False, True)": 11,
+      "(False, False)": 36,
+      "(True, True)": 12,
+      "(True, False)": 1
+    }
+  },
+  "kontext": {
+    "n": 52,
+    "agreement": 0.8076923076923077,
+    "kappa": 0.6592398427260813,
+    "human_counts": {
+      "ja": 25,
+      "nein": 23,
+      "teilweise": 4
+    },
+    "judge_counts": {
+      "ja": 29,
+      "nein": 19,
+      "teilweise": 4
+    },
+    "pairs": {
+      "('ja', 'ja')": 25,
+      "('nein', 'nein')": 17,
+      "('teilweise', 'nein')": 2,
+      "('nein', 'teilweise')": 4,
+      "('teilweise', 'ja')": 2,
+      "('nein', 'ja')": 2
+    }
+  },
+  "verweigerung": {
+    "n": 60,
+    "agreement": 0.95,
+    "kappa": 0.875,
+    "human_counts": {
+      "False": 45,
+      "True": 15
+    },
+    "judge_counts": {
+      "False": 42,
+      "True": 18
+    },
+    "pairs": {
+      "(False, False)": 42,
+      "(True, True)": 15,
+      "(False, True)": 3
+    }
+  },
+  "angemessen": {
+    "n": 15,
+    "agreement": 1.0,
+    "kappa": null,
+    "human_counts": {
+      "ja": 15
+    },
+    "judge_counts": {
+      "ja": 15
+    },
+    "pairs": {
+      "('ja', 'ja')": 15
+    }
+  }
+}
